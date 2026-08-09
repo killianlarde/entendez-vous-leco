@@ -1,0 +1,41 @@
+# ── ATTENTION ────────────────────────────────────────────────────────────────
+# Ce fichier doit exister AVANT le premier « git add ».
+# Le dossier de travail contient ~674 Mo de caches HTML : s'ils entrent une
+# seule fois dans l'historique Git, ils y restent définitivement et GitHub
+# refusera le push.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Caches de scraping (regénérables, ~674 Mo)
+cache/
+cache_episodes/
+
+# Environnements et outils Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# macOS / Windows
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Étapes intermédiaires du pipeline (traçabilité locale, inutiles en ligne)
+episodes.csv
+episodes_enrichis.csv
+classification_v1.csv
+echantillon_validation.csv
+schema_sample.json
+
+# Fichiers temporaires
+*.log
+*.tmp
+*~
