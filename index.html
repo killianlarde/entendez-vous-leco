@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="fr"><head>
+<html lang="fr">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Entendez-vous l'éco ? — l'archive complète, 1747 épisodes triables</title>
-<meta name="description" content="Neuf ans d'archives de l'émission d'économie de France Culture : 1747 épisodes, 2228 invités, 300 séries. Recherche plein texte, filtres par thème, durée, invité et année.">
-<meta name="author" content="Killian Lardé">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Entendez-vous l'éco ? — l'archive complète, 1 747 épisodes</title>
+<meta name="description" content="Explorer les 1 747 épisodes d'« Entendez-vous l'éco ? » (France Culture, 2017-2026) : recherche plein texte, filtres par durée, thème, invité, série, et liste à écouter plus tard.">
+<meta name="theme-color" content="#fbfaf6">
 <link rel="canonical" href="https://killianlarde.github.io/entendez-vous-leco/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
@@ -19,993 +20,950 @@
 <meta name="twitter:title" content="Entendez-vous l'éco ? — l'archive complète">
 <meta name="twitter:description" content="1747 épisodes de 2017 à 2026, 2228 invités, 1673 heures. Recherche plein texte et filtres.">
 <meta name="twitter:image" content="https://killianlarde.github.io/entendez-vous-leco/assets/partage.png">
+<meta name="author" content="Killian Lardé">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <style>
-  .evleco-petit-ecran{display:none}
-  @media (max-width: 900px){
-    .evleco-petit-ecran{display:block;background:#16150f;color:#fbfaf6;padding:14px 18px;
-      font:400 14px/1.5 Archivo,system-ui,sans-serif;text-align:center}
-    .evleco-petit-ecran b{color:#f0b429;font-weight:600}
-  }
-</style>
-<script src="assets/react.production.min.js"></script>
-<script src="assets/react-dom.production.min.js"></script>
-<script src="assets/dc-runtime.js"></script>
-</head>
-<body>
-<x-dc>
-<helmet data-dc-atomics=""><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin=""><style>/* vietnamese */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 400;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f01.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 400;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f02.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 400;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f03.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 500;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f01.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 500;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f02.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 500;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f03.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 600;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f01.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 600;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f02.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 600;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f03.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 700;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f01.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 700;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f02.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Archivo';
-  font-style: normal;
-  font-weight: 700;
-  font-stretch: 100%;
-  font-display: swap;
-  src: url("assets/fonts/f03.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f04.woff2") format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f05.woff2") format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f06.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f07.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f08.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* cyrillic-ext */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/fonts/f09.woff2") format('woff2');
-  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
-}
-/* cyrillic */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/fonts/f10.woff2") format('woff2');
-  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/fonts/f11.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/fonts/f12.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'IBM Plex Mono';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url("assets/fonts/f13.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Newsreader';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f14.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Newsreader';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f15.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Newsreader';
-  font-style: italic;
-  font-weight: 400;
-  font-display: swap;
-  src: url("assets/fonts/f16.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* vietnamese */
-@font-face {
-  font-family: 'Newsreader';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("assets/fonts/f17.woff2") format('woff2');
-  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
-}
-/* latin-ext */
-@font-face {
-  font-family: 'Newsreader';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("assets/fonts/f18.woff2") format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* latin */
-@font-face {
-  font-family: 'Newsreader';
-  font-style: normal;
-  font-weight: 300 700;
-  font-display: swap;
-  src: url("assets/fonts/f19.woff2") format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-</style><style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:400 700;font-stretch:100%;font-display:swap;src:url("assets/fonts/f03.woff2") format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:400;font-display:swap;src:url("assets/fonts/f08.woff2") format('woff2')}
+@font-face{font-family:'IBM Plex Mono';font-style:normal;font-weight:500;font-display:swap;src:url("assets/fonts/f13.woff2") format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;font-display:swap;src:url("assets/fonts/f16.woff2") format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:300 700;font-display:swap;src:url("assets/fonts/f19.woff2") format('woff2')}
+
+*{box-sizing:border-box}
 html,body{margin:0;padding:0}
-body{background:#fbfaf6;color:#16150f;font-family:Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+body{background:#fbfaf6;color:#16150f;font-family:Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
 a{color:inherit;text-decoration:none}
 a:hover{color:#a3231a}
-button{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer;text-align:left}
-input,select{font:inherit;color:#16150f;background:#fbfaf6;border:1px solid #ddd7c8;border-radius:0;padding:7px 9px;outline:none}
+button{font:inherit;color:inherit;background:none;border:none;padding:0;margin:0;cursor:pointer;text-align:left}
+input,select{font:inherit;color:#16150f;background:#fbfaf6;border:1px solid #ddd7c8;border-radius:0;padding:7px 9px;outline:none;-webkit-appearance:none;appearance:none}
+select{background-image:none}
 input:focus,select:focus{border-color:#16150f}
 ::placeholder{color:#a49c8b;font-style:italic}
 input[type=range]{padding:0;border:none;background:none;accent-color:#a3231a;width:100%}
-::-webkit-scrollbar{width:11px;height:11px}
-::-webkit-scrollbar-thumb{background:#ddd7c8}
-::-webkit-scrollbar-track{background:#f3efe4}
-</style></helmet>
+p{text-wrap:pretty}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hov:hover{color:#a3231a}
+.hovbg:hover{background:#f7f3e9}
+.scroll-x{overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.scroll-x::-webkit-scrollbar{display:none}
+@keyframes shIn{from{transform:translateY(102%)}to{transform:translateY(0)}}
+@keyframes drIn{from{transform:translateX(-102%)}to{transform:translateX(0)}}
+@keyframes fdIn{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+<div id="app"></div>
 
-<div class="evleco-petit-ecran">Cette archive est <b>conçue pour un écran d’ordinateur</b>. Sur téléphone l’affichage sera à l’étroit — garde le lien et rouvre-le sur ton ordinateur.</div>
-<div style="min-height:100vh;background:#fbfaf6">
+<script>
+(function(){
+"use strict";
 
-<header style="padding:30px 44px 0;max-width:1680px;margin:0 auto">
-  <h1 style="margin:0;font:400 48px/1 Newsreader,serif;letter-spacing:-.02em;text-align:center">Entendez-vous l'éco&nbsp;?</h1>
-  <div style="display:flex;justify-content:center;gap:10px;align-items:center;font:400 11px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:13px 0 16px">
-    <span>1 747 épisodes</span><span style="color:#cdc6b6">·</span><span>2017 — 2026</span><span style="color:#cdc6b6">·</span><span>France Culture</span><span style="color:#cdc6b6">·</span><span>1 673 heures</span>
-  </div>
-  <div style="border-top:1px solid #16150f;border-bottom:3px double #16150f;height:4px"></div>
-  <nav style="display:flex;gap:30px;padding:14px 2px 0">
-    <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="4">
-      <button sc-camel-on-click="{{ t.on }}" style="display:flex;align-items:baseline;gap:7px;padding-bottom:11px;border-bottom:{{ t.bb }};color:{{ t.col }}">
-        <span style="font:500 13px/1 Archivo,sans-serif;letter-spacing:.02em">{{ t.label }}</span>
-        <span style="font:400 11px/1 'IBM Plex Mono',monospace;color:#a49c8b">{{ t.count }}</span>
-      </button>
-    </sc-for>
-  </nav>
-</header>
+var PAPER='#fbfaf6', INK='#16150f', RED='#a3231a', MUT='#8a8375', LINE='#ddd7c8', SAND='#f7f3e9';
+var MOB_MAX=899;
+var PROFS=['Économiste','Chercheur·se autre','Sociologue','Historien·ne','Journaliste','Dirigeant·e/entrepreneur·e','Géographe','Philosophe','Politiste','Juriste/avocat·e','Écrivain·e','Anthropologue','Haut fonctionnaire','Responsable politique','Syndicaliste','Démographe','Autre / non précisé'];
+var YEARS=['2017','2018','2019','2020','2021','2022','2023','2024','2025','2026'];
 
-<sc-if value="{{ isEps }}" hint-placeholder-val="{{ true }}">
-<main style="display:flex;align-items:flex-start;max-width:1680px;margin:0 auto;border-top:1px solid #ddd7c8">
+var S={
+  tab:'eps', q:'', theme:'', theme2:'', sub:'', serie:'', invite:'',
+  dur:'long', durMin:45, y1:'2017', y2:'2026', sort:'dd', limit:40,
+  open:null, expand:null, comp:false, sec:false, themesOpen:true, hideDone:false,
+  qi:'', prof:'', sortInv:'nb', limitInv:80, qs:'', limitSer:60,
+  queue:[], done:[], ready:false, drawer:false, durMenu:false, swipe:null,
+  focus:null, caret:0
+};
+var D={eps:null,tax:null,inv:null,ser:null,idx:null,serieCount:{}};
+var app=document.getElementById('app');
 
-  <aside style="width:288px;flex:none;border-right:1px solid #ddd7c8;padding:24px 26px 60px;position:sticky;top:0">
-    <input type="search" value="{{ q }}" sc-camel-on-change="{{ onQ }}" placeholder="dette, Piketty, Rungis…" style="width:100%;border:none;border-bottom:1px solid #16150f;background:none;padding:0 0 7px;font:400 16px/1.2 Newsreader,serif">
-    <div style="font:400 11.5px/1.4 Archivo,sans-serif;color:#a49c8b;margin-top:7px">Titres, résumés complets et invités.</div>
-
-    <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:26px 0 10px">Durée</div>
-    <div style="display:flex;flex-direction:column;gap:6px">
-      <sc-for list="{{ durOpts }}" as="d" hint-placeholder-count="3">
-        <button sc-camel-on-click="{{ d.on }}" style="display:flex;justify-content:space-between;align-items:baseline;padding:8px 11px;background:{{ d.bg }};color:{{ d.fg }};border:1px solid {{ d.bd }};font:400 14.5px/1.15 Newsreader,serif">
-          <span>{{ d.label }}</span><span style="font:400 11px/1 'IBM Plex Mono',monospace;opacity:.7">{{ d.count }}</span>
-        </button>
-      </sc-for>
-    </div>
-    <div style="margin-top:13px;opacity:{{ minOpacity }}">
-      <div style="display:flex;justify-content:space-between;font:400 11.5px/1 Archivo,sans-serif;color:#8a8375;margin-bottom:8px"><span>Au moins</span><span style="color:#16150f;font-family:'IBM Plex Mono',monospace">{{ durMinLabel }}</span></div>
-      <input type="range" min="0" max="90" step="5" value="{{ durMin }}" sc-camel-on-change="{{ onDurMin }}">
-    </div>
-
-    <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:26px 0 10px">Période</div>
-    <div style="display:flex;gap:9px;align-items:center">
-      <sc-raw-select value="{{ y1 }}" sc-camel-on-change="{{ onY1 }}" style="flex:1;font:400 14px/1.2 Newsreader,serif">
-        <option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option>
-      </sc-raw-select>
-      <span style="color:#a49c8b">—</span>
-      <sc-raw-select value="{{ y2 }}" sc-camel-on-change="{{ onY2 }}" style="flex:1;font:400 14px/1.2 Newsreader,serif">
-        <option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option>
-      </sc-raw-select>
-    </div>
-
-    <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:26px 0 10px">Thème</div>
-    <sc-raw-select value="{{ theme }}" sc-camel-on-change="{{ onTheme }}" style="width:100%;font:400 14px/1.2 Newsreader,serif">
-      <sc-for list="{{ themeOpts }}" as="o" hint-placeholder-count="18"><option value="{{ o.v }}">{{ o.l }}</option></sc-for>
-    </sc-raw-select>
-    <div style="margin-top:9px">
-      <sc-raw-select value="{{ sub }}" sc-camel-on-change="{{ onSub }}" style="width:100%;font:400 14px/1.2 Newsreader,serif;color:{{ subColor }}">
-        <sc-for list="{{ subOpts }}" as="o" hint-placeholder-count="5"><option value="{{ o.v }}">{{ o.l }}</option></sc-for>
-      </sc-raw-select>
-    </div>
-    <div style="margin-top:9px">
-      <sc-raw-select value="{{ theme2 }}" sc-camel-on-change="{{ onTheme2 }}" style="width:100%;font:400 14px/1.2 Newsreader,serif;color:{{ theme2Color }}">
-        <sc-for list="{{ theme2Opts }}" as="o" hint-placeholder-count="18"><option value="{{ o.v }}">{{ o.l }}</option></sc-for>
-      </sc-raw-select>
-    </div>
-    <button sc-camel-on-click="{{ toggleSec }}" style="display:flex;gap:9px;align-items:baseline;margin-top:12px;font:400 13.5px/1.35 Newsreader,serif;color:#4b463a">
-      <span style="flex:none;white-space:nowrap;font:400 13px/1.2 'IBM Plex Mono',monospace;color:#a3231a">{{ secBox }}</span><span>Compter aussi les thèmes secondaires</span>
-    </button>
-
-    <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:26px 0 10px">Série</div>
-    <sc-raw-select value="{{ serie }}" sc-camel-on-change="{{ onSerie }}" style="width:100%;font:400 14px/1.2 Newsreader,serif">
-      <sc-for list="{{ serieOpts }}" as="o" hint-placeholder-count="12"><option value="{{ o.v }}">{{ o.l }}</option></sc-for>
-    </sc-raw-select>
-    <button sc-camel-on-click="{{ toggleComp }}" style="display:flex;gap:9px;align-items:baseline;margin-top:12px;font:400 13.5px/1.35 Newsreader,serif;color:#4b463a">
-      <span style="flex:none;white-space:nowrap;font:400 13px/1.2 'IBM Plex Mono',monospace;color:#a3231a">{{ compBox }}</span><span>Uniquement les épisodes de série (≥ 3 volets)</span>
-    </button>
-
-    <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:26px 0 10px">Écoute</div>
-    <button sc-camel-on-click="{{ toggleHideDone }}" style="display:flex;gap:9px;align-items:baseline;font:400 13.5px/1.35 Newsreader,serif;color:#4b463a">
-      <span style="flex:none;white-space:nowrap;font:400 13px/1.2 'IBM Plex Mono',monospace;color:#a3231a">{{ doneBox }}</span><span>Masquer ce que j'ai déjà écouté <span style="color:#a49c8b">{{ doneCount }}</span></span>
-    </button>
-
-    <sc-if value="{{ hasInvite }}">
-      <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:26px 0 10px">Invité</div>
-      <button sc-camel-on-click="{{ clearInvite }}" style="display:flex;justify-content:space-between;gap:8px;width:100%;border:1px solid #a3231a;color:#a3231a;padding:7px 11px;font:400 14px/1.2 Newsreader,serif"><span>{{ invite }}</span><span>✕</span></button>
-    </sc-if>
-
-    <button sc-camel-on-click="{{ reset }}" style="margin-top:28px;border-top:1px solid #ddd7c8;padding-top:15px;width:100%;font:400 13px/1.4 Newsreader,serif;font-style:italic;color:#8a8375">Réinitialiser tous les filtres</button>
-  </aside>
-
-  <section style="flex:1;min-width:0;padding:24px 40px 70px">
-
-    <sc-if value="{{ notReady }}" hint-placeholder-val="{{ true }}">
-      <div style="border:1px dashed #ddd7c8;padding:70px;text-align:center;font:400 16px/1.6 Newsreader,serif;font-style:italic;color:#a49c8b">Chargement de l'archive — 1 747 épisodes et leurs résumés complets…</div>
-    </sc-if>
-
-    <sc-if value="{{ showThemes }}" hint-placeholder-val="{{ true }}">
-      <div style="border:1px solid #ddd7c8;background:#f7f3e9;padding:20px 24px 22px;margin-bottom:22px">
-        <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px">
-          <span style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375">Vue d'ensemble — 17 thèmes, {{ overviewNote }}</span>
-          <button sc-camel-on-click="{{ hideThemes }}" style="font:400 12.5px/1 Newsreader,serif;font-style:italic;color:#a3231a">replier ▴</button>
-        </div>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:9px 44px">
-          <sc-for list="{{ themeBars }}" as="b" hint-placeholder-count="17">
-            <button sc-camel-on-click="{{ b.on }}" style-hover="opacity:.62" style="display:flex;align-items:center;gap:12px;min-width:0">
-              <span style="width:200px;flex:none;font:400 13.5px/1.25 Newsreader,serif;color:{{ b.fg }}">{{ b.label }}</span>
-              <span style="flex:1;height:10px;background:#e7e1d3;display:block"><span style="display:block;height:10px;width:{{ b.w }}%;background:{{ b.bar }}"></span></span>
-              <span style="width:34px;flex:none;text-align:right;font:400 11px/1 'IBM Plex Mono',monospace;color:#8a8375">{{ b.count }}</span>
-            </button>
-          </sc-for>
-        </div>
-      </div>
-    </sc-if>
-
-    <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;min-height:26px">
-      <sc-for list="{{ chips }}" as="c" hint-placeholder-count="2">
-        <button sc-camel-on-click="{{ c.on }}" style="border:1px solid #a3231a;color:#a3231a;padding:4px 11px;font:400 12px/1.3 Archivo,sans-serif">{{ c.label }} ✕</button>
-      </sc-for>
-      <sc-if value="{{ themesHidden }}">
-        <button sc-camel-on-click="{{ openThemes }}" style="font:400 12.5px/1 Newsreader,serif;font-style:italic;color:#8a8375">vue d'ensemble ▾</button>
-      </sc-if>
-    </div>
-
-    <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #16150f;padding-bottom:9px">
-      <span style="font:400 17px/1.2 Newsreader,serif"><b style="font-weight:600">{{ nResults }}</b> <span style="color:#6f6859">épisodes · {{ totalHours }} d'écoute</span></span>
-      <div style="display:flex;gap:18px;align-items:baseline">
-        <button sc-camel-on-click="{{ randomPick }}" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#6f6859">Au hasard ↻</button>
-        <sc-raw-select value="{{ sort }}" sc-camel-on-change="{{ onSort }}" style="border:none;background:none;padding:4px 0;font:400 13px/1 Newsreader,serif;font-style:italic;color:#6f6859">
-          <option value="dd">Les plus récents d'abord</option>
-          <option value="da">Les plus anciens d'abord</option>
-          <option value="dur">Les plus longs d'abord</option>
-          <option value="t">Titre A → Z</option>
-        </sc-raw-select>
-      </div>
-    </div>
-
-    <sc-for list="{{ rows }}" as="e" hint-placeholder-count="10">
-      <article id="{{ e.domId }}" style="border-bottom:1px solid #ddd7c8;padding:17px 0">
-        <div style="display:grid;grid-template-columns:92px 1fr 100px;gap:0 24px;align-items:baseline">
-          <div style="font:400 12px/1.55 Archivo,sans-serif;color:#8a8375">{{ e.dateFr }}<span style="display:block;color:#a3231a;font-size:11px">{{ e.mark }}</span></div>
-          <div style="min-width:0">
-            <button sc-camel-on-click="{{ e.toggle }}" style-hover="color:#a3231a" style="display:block;width:100%;margin:0 0 6px;font:500 21px/1.28 Newsreader,serif;color:{{ e.titleColor }}">{{ e.titre }}</button>
-            <p style="margin:0 0 7px;font:400 14.5px/1.5 Newsreader,serif;color:#4b463a">{{ e.chapo }}</p>
-            <div style="display:flex;flex-wrap:wrap;gap:0 10px;font:400 12.5px/1.6 Newsreader,serif;font-style:italic;color:#6f6859">
-              <span>{{ e.guests }}</span>
-              <span style="color:#cdc6b6">·</span>
-              <button sc-camel-on-click="{{ e.onSerie }}" style="font:inherit;color:{{ e.serieColor }};border-bottom:{{ e.serieBorder }}">{{ e.serieLabel }}</button>
-              <span style="color:#cdc6b6">·</span>
-              <button sc-camel-on-click="{{ e.onTheme }}" style="font:inherit;color:#a3231a">{{ e.themeLabel }}</button>
-            </div>
-          </div>
-          <div style="text-align:right">
-            <div style="font:500 24px/1 Newsreader,serif;color:{{ e.durColor }}">{{ e.mins }}<span style="font-size:13px;color:#8a8375"> min</span></div>
-            <div style="height:3px;background:#e7e1d3;margin-top:8px"><div style="height:3px;width:{{ e.barW }}%;background:{{ e.durColor }}"></div></div>
-          </div>
-        </div>
-
-        <sc-if value="{{ e.open }}">
-          <div style="display:grid;grid-template-columns:92px 1fr 100px;gap:0 24px;margin-top:16px">
-            <div></div>
-            <div style="border-top:1px dashed #ddd7c8;padding-top:16px;min-width:0">
-              <sc-for list="{{ e.paras }}" as="p" hint-placeholder-count="3">
-                <p style="margin:0 0 11px;font:400 15px/1.62 Newsreader,serif;color:#332f26;max-width:74ch">{{ p.t }}</p>
-              </sc-for>
-
-              <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:20px 0 10px">Invités</div>
-              <div style="display:flex;flex-wrap:wrap;gap:8px">
-                <sc-for list="{{ e.invs }}" as="g" hint-placeholder-count="2">
-                  <button sc-camel-on-click="{{ g.on }}" style="border:1px solid #ddd7c8;background:#f7f3e9;padding:7px 11px;max-width:330px">
-                    <span style="display:block;font:500 13.5px/1.3 Newsreader,serif">{{ g.n }}</span>
-                    <span style="display:block;font:400 11.5px/1.4 Archivo,sans-serif;color:#8a8375">{{ g.q }}</span>
-                  </button>
-                </sc-for>
-              </div>
-
-              <sc-if value="{{ e.hasRefs }}">
-                <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:20px 0 8px">Références</div>
-                <div style="font:400 13px/1.65 Newsreader,serif;color:#6f6859;max-width:80ch">{{ e.refs }}</div>
-              </sc-if>
-
-              <sc-if value="{{ e.hasNear }}">
-                <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin:20px 0 8px">À côté de celui-ci</div>
-                <div style="display:flex;flex-direction:column;gap:5px">
-                  <sc-for list="{{ e.near }}" as="n" hint-placeholder-count="3">
-                    <button sc-camel-on-click="{{ n.on }}" style="display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #f0ebdd;padding-bottom:5px;font:400 14px/1.4 Newsreader,serif">
-                      <span>{{ n.t }}</span><span style="font:400 11px/1 'IBM Plex Mono',monospace;color:#8a8375;flex:none">{{ n.m }}</span>
-                    </button>
-                  </sc-for>
-                </div>
-              </sc-if>
-
-              <div style="display:flex;gap:16px;align-items:center;margin-top:20px">
-                <a href="{{ e.url }}" target="_blank" rel="noopener" style="background:#16150f;color:#fbfaf6;padding:9px 15px;font:500 12.5px/1 Archivo,sans-serif">Écouter sur Radio France ↗</a>
-                <button sc-camel-on-click="{{ e.queue }}" style-hover="color:#a3231a" style="font:400 12.5px/1 Archivo,sans-serif;color:#4b463a;border-bottom:1px solid #cdc6b6;padding-bottom:4px">{{ e.queueLabel }}</button>
-                <button sc-camel-on-click="{{ e.done }}" style-hover="color:#a3231a" style="font:400 12.5px/1 Archivo,sans-serif;color:{{ e.doneColor }};border-bottom:1px solid #cdc6b6;padding-bottom:4px">{{ e.doneLabel }}</button>
-                <button sc-camel-on-click="{{ e.toggle }}" style="font:400 12.5px/1 Archivo,sans-serif;color:#8a8375">replier ▴</button>
-              </div>
-            </div>
-            <div></div>
-          </div>
-        </sc-if>
-      </article>
-    </sc-for>
-
-    <sc-if value="{{ noResults }}">
-      <div style="border:1px dashed #ddd7c8;padding:56px;text-align:center;font:400 16px/1.5 Newsreader,serif;font-style:italic;color:#8a8375">Aucun épisode ne répond à ces critères.</div>
-    </sc-if>
-
-    <sc-if value="{{ hasMore }}">
-      <button sc-camel-on-click="{{ more }}" style="display:block;margin:30px auto 0;border:1px solid #ddd7c8;padding:12px 30px;font:400 14px/1 Newsreader,serif;color:#4b463a">{{ moreLabel }}</button>
-    </sc-if>
-  </section>
-</main>
-</sc-if>
-
-<sc-if value="{{ isInv }}">
-<main style="max-width:1680px;margin:0 auto;border-top:1px solid #ddd7c8;padding:26px 44px 70px">
-  <div style="border:1px solid #ddd7c8;background:#f7f3e9;padding:18px 24px 14px;margin-bottom:24px">
-    <div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#8a8375;margin-bottom:10px">Les habitués — 81 invités venus cinq fois ou plus</div>
-    <div style="position:relative;height:150px">
-      <sc-for list="{{ stars }}" as="s" hint-placeholder-count="30">
-        <div style="position:absolute;left:{{ s.x }}%;top:{{ s.y }}%;width:{{ s.d }}px;height:{{ s.d }}px;border-radius:50%;background:{{ s.c }}"></div>
-      </sc-for>
-    </div>
-  </div>
-
-  <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:18px">
-    <input type="search" value="{{ qi }}" sc-camel-on-change="{{ onQi }}" placeholder="Chercher un invité…" style="flex:1;min-width:260px;border:none;border-bottom:1px solid #16150f;background:none;padding:0 0 7px;font:400 16px/1.2 Newsreader,serif">
-    <sc-raw-select value="{{ prof }}" sc-camel-on-change="{{ onProf }}" style="font:400 14px/1.2 Newsreader,serif">
-      <sc-for list="{{ profOpts }}" as="o" hint-placeholder-count="17"><option value="{{ o.v }}">{{ o.l }}</option></sc-for>
-    </sc-raw-select>
-    <sc-raw-select value="{{ sortInv }}" sc-camel-on-change="{{ onSortInv }}" style="font:400 14px/1.2 Newsreader,serif">
-      <option value="nb">Par nombre de passages</option>
-      <option value="az">Alphabétique</option>
-      <option value="prof">Par profession</option>
-    </sc-raw-select>
-  </div>
-
-  <div style="display:grid;grid-template-columns:250px 1fr 180px 60px;gap:0 24px;border-bottom:1px solid #16150f;padding-bottom:9px;font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8a8375">
-    <span>Nom · <b style="font-weight:400;color:#16150f">{{ nInv }}</b></span><span>Présenté à l'antenne comme</span><span>Profession</span><span style="text-align:right">Passages</span>
-  </div>
-  <sc-for list="{{ invRows }}" as="g" hint-placeholder-count="14">
-    <button sc-camel-on-click="{{ g.on }}" style-hover="background:#f7f3e9" style="display:grid;grid-template-columns:250px 1fr 180px 60px;gap:0 24px;width:100%;align-items:baseline;border-bottom:1px solid #ddd7c8;padding:13px 6px;margin:0 -6px">
-      <span style="font:500 16px/1.3 Newsreader,serif">{{ g.n }}</span>
-      <span style="font:400 13.5px/1.45 Newsreader,serif;color:#6f6859">{{ g.q }}</span>
-      <span style="font:400 12px/1.3 Archivo,sans-serif;color:#4b463a">{{ g.p }}</span>
-      <span style="text-align:right;font:500 14px/1 'IBM Plex Mono',monospace;color:{{ g.c }}">{{ g.nb }}</span>
-    </button>
-  </sc-for>
-  <sc-if value="{{ hasMoreInv }}">
-    <button sc-camel-on-click="{{ moreInv }}" style="display:block;margin:30px auto 0;border:1px solid #ddd7c8;padding:12px 30px;font:400 14px/1 Newsreader,serif;color:#4b463a">Afficher 80 invités de plus</button>
-  </sc-if>
-</main>
-</sc-if>
-
-<sc-if value="{{ isSer }}">
-<main style="max-width:1680px;margin:0 auto;border-top:1px solid #ddd7c8;padding:26px 44px 70px">
-  <div style="display:flex;gap:14px;align-items:baseline;margin-bottom:18px">
-    <input type="search" value="{{ qs }}" sc-camel-on-change="{{ onQs }}" placeholder="Chercher une série…" style="flex:1;border:none;border-bottom:1px solid #16150f;background:none;padding:0 0 7px;font:400 16px/1.2 Newsreader,serif">
-    <span style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#8a8375">{{ nSer }} séries de deux épisodes ou plus</span>
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd7c8;border:1px solid #ddd7c8">
-    <sc-for list="{{ serRows }}" as="s" hint-placeholder-count="12">
-      <button sc-camel-on-click="{{ s.on }}" style-hover="background:#f7f3e9" style="background:#fbfaf6;padding:17px 20px;display:flex;flex-direction:column;gap:8px;height:100%">
-        <span style="font:500 18px/1.28 Newsreader,serif">{{ s.s }}</span>
-        <span style="font:400 12px/1.4 Archivo,sans-serif;color:#a3231a">{{ s.th }}</span>
-        <span style="display:flex;gap:10px;align-items:baseline;font:400 11.5px/1 'IBM Plex Mono',monospace;color:#8a8375;margin-top:auto">{{ s.meta }}</span>
-      </button>
-    </sc-for>
-  </div>
-  <sc-if value="{{ hasMoreSer }}">
-    <button sc-camel-on-click="{{ moreSer }}" style="display:block;margin:30px auto 0;border:1px solid #ddd7c8;padding:12px 30px;font:400 14px/1 Newsreader,serif;color:#4b463a">Afficher 60 séries de plus</button>
-  </sc-if>
-</main>
-</sc-if>
-
-<sc-if value="{{ isQ }}">
-<main style="max-width:1100px;margin:0 auto;border-top:1px solid #ddd7c8;padding:26px 44px 70px">
-  <div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #16150f;padding-bottom:9px">
-    <span style="font:400 17px/1.2 Newsreader,serif"><b style="font-weight:600">{{ nQueue }}</b> <span style="color:#6f6859">épisodes en attente · {{ queueHours }}</span></span>
-    <div style="display:flex;gap:18px;align-items:baseline">
-      <button sc-camel-on-click="{{ exportListe }}" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#4b463a">Exporter ma liste</button>
-      <button sc-camel-on-click="{{ importListe }}" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#4b463a">Importer une liste</button>
-      <button sc-camel-on-click="{{ clearQueue }}" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#8a8375">Vider la file</button>
-    </div>
-  </div>
-  <sc-for list="{{ queueRows }}" as="e" hint-placeholder-count="3">
-    <div style="display:grid;grid-template-columns:92px 1fr 120px 100px;gap:0 24px;align-items:baseline;border-bottom:1px solid #ddd7c8;padding:16px 0">
-      <div style="font:400 12px/1.4 Archivo,sans-serif;color:#8a8375">{{ e.dateFr }}</div>
-      <div>
-        <div style="font:500 19px/1.3 Newsreader,serif">{{ e.titre }}</div>
-        <div style="font:400 12.5px/1.5 Newsreader,serif;font-style:italic;color:#6f6859;margin-top:5px">{{ e.guests }}</div>
-      </div>
-      <a href="{{ e.url }}" target="_blank" rel="noopener" style="font:500 12.5px/1 Archivo,sans-serif;border-bottom:1px solid #cdc6b6;padding-bottom:4px;justify-self:start">Écouter ↗</a>
-      <div style="text-align:right">
-        <div style="font:500 22px/1 Newsreader,serif">{{ e.mins }}<span style="font-size:12px;color:#8a8375"> min</span></div>
-        <div style="display:flex;gap:12px;justify-content:flex-end;margin-top:8px">
-          <button sc-camel-on-click="{{ e.done }}" style-hover="color:#a3231a" style="font:400 11.5px/1 Archivo,sans-serif;color:#4b463a">écouté ✓</button>
-          <button sc-camel-on-click="{{ e.queue }}" style-hover="color:#a3231a" style="font:400 11.5px/1 Archivo,sans-serif;color:#8a8375">retirer ✕</button>
-        </div>
-      </div>
-    </div>
-  </sc-for>
-  <sc-if value="{{ queueEmpty }}">
-    <div style="border:1px dashed #ddd7c8;padding:56px;text-align:center;font:400 16px/1.6 Newsreader,serif;font-style:italic;color:#8a8375;margin-top:20px">Rien pour l'instant. Dépliez un épisode et ajoutez-le à la file&nbsp;;<br>elle est conservée d'une session à l'autre.</div>
-  </sc-if>
-  <div style="margin-top:26px;font:400 12.5px/1.6 Archivo,sans-serif;color:#a49c8b;text-align:center">{{ nDoneLabel }} · marquer un épisode écouté le retire de la file.<br>Ta liste est enregistrée dans ce navigateur. Pour la retrouver sur un autre ordinateur, ou avant de nettoyer ton historique, utilise « Exporter ma liste ».</div>
-</main>
-</sc-if>
-
-<footer style="max-width:1680px;margin:0 auto;border-top:1px solid #ddd7c8;padding:20px 44px 40px;font:400 12px/1.6 Archivo,sans-serif;color:#a49c8b;text-align:center">
-  Données extraites de radiofrance.fr en août 2026 · classement thématique semi-automatique · les liens « Écouter » ouvrent la page officielle de l'épisode.
-  <div style="margin-top:10px;color:#b8b1a1">
-    Projet personnel et indépendant, sans lien avec Radio France ni France Culture.
-    Les titres, résumés et enregistrements sont la propriété de Radio France ; ils sont repris ici à des fins
-    de documentation et d'orientation vers les pages d'écoute officielles. Retrait sur simple demande.
-  </div>
-</footer>
-
-</div>
-
-</x-dc>
-<script type="text/x-dc" data-dc-script="" data-props="{&quot;$preview&quot;:{&quot;width&quot;:1680,&quot;height&quot;:1050}}">
-const PAPER='#fbfaf6', INK='#16150f', RED='#a3231a', MUT='#8a8375', LINE='#ddd7c8';
-const PROFS=['Économiste','Chercheur·se autre','Sociologue','Historien·ne','Journaliste','Dirigeant·e/entrepreneur·e','Géographe','Philosophe','Politiste','Juriste/avocat·e','Écrivain·e','Anthropologue','Haut fonctionnaire','Responsable politique','Syndicaliste','Démographe','Autre / non précisé'];
-
-class Component extends DCLogic {
-  state = {
-    tab:'eps', q:'', theme:'', theme2:'', sub:'', serie:'', invite:'', dur:'long', durMin:45,
-    y1:'2017', y2:'2026', sort:'dd', limit:40, open:null, comp:false, sec:false, themesOpen:true,
-    qi:'', prof:'', sortInv:'nb', limitInv:80, qs:'', limitSer:60, queue:[], done:[], hideDone:false, ready:false
-  };
-
-  componentDidMount(){
-    let queue=[], done=[], saved=null;
-    try{ queue=JSON.parse(localStorage.getItem('evleco:queue')||'[]'); }catch(err){ queue=[]; }
-    try{ done=JSON.parse(localStorage.getItem('evleco:done')||'[]'); }catch(err){ done=[]; }
-    try{ saved=JSON.parse(localStorage.getItem('evleco:filtres')||'null'); }catch(err){ saved=null; }
-    if(saved) this.setState(saved);
-    const emb = typeof window!=='undefined' ? window.__EVLECO : null;
-    const source = emb
-      ? Promise.resolve([emb.eps, emb.tax, emb.inv, emb.ser])
-      : Promise.all(['data/episodes.json','data/taxonomie.json','data/invites.json','data/series.json']
-        .map(u=>fetch(u).then(r=>r.json())));
-    source
-      .then(([eps,tax,inv,ser])=>{
-        this.eps=eps; this.tax=tax; this.inv=inv; this.ser=ser;
-        this.idx=eps.map(e=>((e.t||'')+' '+(e.c||'')+' '+(e.l||'')+' '+(e.s||'')+' '+(e.inv||[]).map(g=>g.n+' '+(g.q||'')).join(' ')).toLowerCase());
-        this.serieCount={}; eps.forEach(e=>{ if(e.s) this.serieCount[e.s]=(this.serieCount[e.s]||0)+1; });
-        this.setState({ready:true, queue:queue.filter(id=>eps[id]), done:done.filter(id=>eps[id])});
-      })
-      .catch(err=>{ console.error('Chargement des données', err); });
-  }
-
-  set(patch){
-    this.setState(Object.assign({limit:40}, patch, patch.themesOpen===undefined?{themesOpen:false}:{}), ()=>{
-      const s=this.state;
-      try{ localStorage.setItem('evleco:filtres', JSON.stringify({q:s.q,theme:s.theme,theme2:s.theme2,sub:s.sub,serie:s.serie,invite:s.invite,dur:s.dur,durMin:s.durMin,y1:s.y1,y2:s.y2,sort:s.sort,comp:s.comp,sec:s.sec,hideDone:s.hideDone,themesOpen:s.themesOpen})); }catch(err){}
-    });
-  }
-
-  toggleDone(id){
-    const d=this.state.done.slice(), i=d.indexOf(id);
-    if(i>=0) d.splice(i,1); else d.push(id);
-    const q=this.state.queue.filter(x=>d.indexOf(x)<0);
-    try{ localStorage.setItem('evleco:done', JSON.stringify(d)); localStorage.setItem('evleco:queue', JSON.stringify(q)); }catch(err){}
-    this.setState({done:d, queue:q});
-  }
-
-  focus(id){
-    setTimeout(()=>{
-      const el=document.getElementById('ep-'+id);
-      if(el) window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top-70, behavior:'smooth'});
-    },80);
-  }
-
-  exportListe(){
-    const eps=this.eps||[];
-    const url=id=>(eps[id]&&eps[id].u)||null;
-    const payload={
-      format:'entendez-vous-leco/liste', version:1,
-      exporte:new Date().toISOString().slice(0,10),
-      aEcouter:this.state.queue.map(url).filter(Boolean),
-      ecoutes:this.state.done.map(url).filter(Boolean)
-    };
-    try{
-      const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
-      const a=document.createElement('a');
-      a.href=URL.createObjectURL(blob);
-      a.download='ma-liste-entendez-vous-leco.json';
-      document.body.appendChild(a); a.click();
-      setTimeout(()=>{ URL.revokeObjectURL(a.href); a.remove(); },0);
-    }catch(err){ alert("L'export n'a pas pu être lancé sur ce navigateur."); }
-  }
-
-  importListe(){
-    const inp=document.createElement('input');
-    inp.type='file'; inp.accept='application/json,.json';
-    inp.onchange=()=>{
-      const f=inp.files&&inp.files[0]; if(!f) return;
-      const r=new FileReader();
-      r.onload=()=>{
-        try{
-          const d=JSON.parse(String(r.result));
-          const eps=this.eps||[]; const byUrl={};
-          eps.forEach(e=>{ if(e.u) byUrl[e.u]=e.id; });
-          const map=l=>(Array.isArray(l)?l:[]).map(u=>byUrl[u]).filter(x=>x!==undefined);
-          const q=map(d.aEcouter), dn=map(d.ecoutes);
-          if(!q.length && !dn.length){ alert("Aucun épisode reconnu dans ce fichier."); return; }
-          const uniq=a=>a.filter((x,i)=>a.indexOf(x)===i);
-          const done=uniq(this.state.done.concat(dn));
-          const queue=uniq(this.state.queue.concat(q)).filter(x=>done.indexOf(x)<0);
-          try{
-            localStorage.setItem('evleco:queue',JSON.stringify(queue));
-            localStorage.setItem('evleco:done',JSON.stringify(done));
-          }catch(err){}
-          this.setState({queue:queue, done:done, tab:'q'});
-          alert(q.length+' épisode(s) ajouté(s) à la file, '+dn.length+' marqué(s) écouté(s).');
-        }catch(err){ alert("Ce fichier n'est pas une liste « Entendez-vous l'éco ? » valide."); }
-      };
-      r.readAsText(f);
-    };
-    inp.click();
-  }
-
-  fmtDate(d){ return d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4); }
-  fmtHours(sec){ const h=Math.floor(sec/3600), m=Math.round(sec%3600/60); return h? h+' h '+String(m).padStart(2,'0') : m+' min'; }
-  num(n){ return n.toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '); }
-
-  clean(e){
-    let titre=e.t, num='';
-    if(e.s && e.t.indexOf(e.s)===0){
-      const i=e.t.indexOf('·');
-      if(i>0){ num=e.t.slice(e.s.length,i).trim(); titre=e.t.slice(i+1).trim(); }
-    }
-    return {titre, num};
-  }
-
-  filtered(){
-    const s=this.state, eps=this.eps||[];
-    const q=s.q.trim().toLowerCase();
-    const y1=+s.y1, y2=+s.y2;
-    const out=[];
-    const done=s.hideDone?new Set(s.done):null;
-    for(let i=0;i<eps.length;i++){
-      const e=eps[i];
-      if(done && done.has(e.id)) continue;
-      const y=+e.d.slice(0,4);
-      if(y<y1||y>y2) continue;
-      if(s.dur==='long'){ if(e.dur < s.durMin*60) continue; }
-      else if(s.dur==='court'){ if(e.dur>=2700) continue; }
-      if(s.theme){ const hit = e.th===s.theme || (s.sec && (e.ts||[]).indexOf(s.theme)>=0); if(!hit) continue; }
-      if(s.sub && e.st!==s.sub) continue;
-      if(s.theme2){ const hit2 = e.th===s.theme2 || (e.ts||[]).indexOf(s.theme2)>=0; if(!hit2) continue; }
-      if(s.serie && e.s!==s.serie) continue;
-      if(s.comp && (!e.s || (this.serieCount[e.s]||0)<3)) continue;
-      if(s.invite && !(e.inv||[]).some(g=>g.n===s.invite)) continue;
-      if(q && this.idx[i].indexOf(q)<0) continue;
-      out.push(e);
-    }
-    const cmp={
-      dd:(a,b)=>b.d.localeCompare(a.d),
-      da:(a,b)=>a.d.localeCompare(b.d),
-      dur:(a,b)=>b.dur-a.dur,
-      t:(a,b)=>a.t.localeCompare(b.t,'fr')
-    }[s.sort];
-    return out.sort(cmp);
-  }
-
-  near(e){
-    const eps=this.eps;
-    const pool=eps.filter(x=>x.id!==e.id && (x.s&&x.s===e.s || x.st===e.st));
-    pool.sort((a,b)=>{
-      const as=(a.s&&a.s===e.s)?0:1, bs=(b.s&&b.s===e.s)?0:1;
-      if(as!==bs) return as-bs;
-      return Math.abs(new Date(a.d)-new Date(e.d))-Math.abs(new Date(b.d)-new Date(e.d));
-    });
-    return pool.slice(0,4);
-  }
-
-  toggleQueue(id){
-    const q=this.state.queue.slice();
-    const i=q.indexOf(id);
-    if(i>=0) q.splice(i,1); else q.push(id);
-    try{ localStorage.setItem('evleco:queue', JSON.stringify(q)); }catch(err){}
-    this.setState({queue:q});
-  }
-
-  row(e){
-    const s=this.state, c=this.clean(e);
-    const open=s.open===e.id;
-    const long=e.dur>=2700;
-    const inQ=s.queue.indexOf(e.id)>=0;
-    const isDone=s.done.indexOf(e.id)>=0;
-    const g=(e.inv||[]).map(x=>x.n).join(', ');
-    const r={
-      domId:'ep-'+e.id,
-      mark:isDone?'✓ écouté':'',
-      doneLabel:isDone?'✓ déjà écouté':'Marquer comme écouté',
-      doneColor:isDone?RED:'#4b463a',
-      done:()=>this.toggleDone(e.id),
-      dateFr:this.fmtDate(e.d),
-      titre:c.titre,
-      chapo:open?'':e.c,
-      guests:g||'Sans invité crédité',
-      serieLabel:e.s? ('série '+e.s+(c.num?' '+c.num:'')) : 'épisode isolé',
-      serieColor:e.s?'#4b463a':'#a49c8b',
-      serieBorder:e.s?'1px solid #cdc6b6':'none',
-      themeLabel:e.th+(e.st&&e.st!=='(général)'? ' › '+e.st : ''),
-      mins:Math.round(e.dur/60),
-      barW:Math.min(100, Math.round(e.dur/3900*100)),
-      durColor: long?INK:'#a49c8b',
-      titleColor: isDone?'#a49c8b':(long?INK:'#6f6859'),
-      open, url:e.u,
-      toggle:()=>this.setState({open:open?null:e.id}),
-      onSerie:()=>{ if(e.s) this.set({serie:e.s, open:null}); },
-      onTheme:()=>this.set({theme:e.th, sub:'', open:null}),
-      queue:()=>this.toggleQueue(e.id),
-      queueLabel: inQ? '✓ dans la file d’écoute' : '+ Ajouter à la file d’écoute',
-      paras:[], invs:[], near:[], hasRefs:false, hasNear:false, refs:''
-    };
-    if(open){
-      r.paras=(e.l||e.c||'').split('\n\n').filter(Boolean).map((t,i)=>({t,key:i}));
-      r.invs=(e.inv||[]).map(x=>({n:x.n, q:x.q||'', on:()=>this.set({invite:x.n, tab:'eps', open:null})}));
-      r.refs=(e.ref||'').split(' | ').join(' · ');
-      r.hasRefs=!!(e.ref&&e.ref.length>2);
-      const nr=this.near(e);
-      r.hasNear=nr.length>0;
-      r.near=nr.map(x=>({t:this.clean(x).titre, m:Math.round(x.dur/60)+' min', on:()=>{
-        this.set({q:'',theme:'',sub:'',theme2:'',serie:'',invite:'',dur:'',comp:false,y1:'2017',y2:'2026',sort:'dd',open:x.id});
-        this.focus(x.id);
-      }}));
-    }
-    return r;
-  }
-
-  renderVals(){
-    const s=this.state;
-    const base={
-      isEps:s.tab==='eps', isInv:s.tab==='inv', isSer:s.tab==='ser', isQ:s.tab==='queue',
-      q:s.q, qi:s.qi, qs:s.qs, theme:s.theme, theme2:s.theme2, sub:s.sub, serie:s.serie,
-      invite:s.invite, hasInvite:!!s.invite, sort:s.sort, prof:s.prof, sortInv:s.sortInv,
-      y1:s.y1, y2:s.y2, durMin:s.durMin, durMinLabel:s.durMin?s.durMin+' min':'toutes durées',
-      minOpacity:s.dur==='long'?'1':'.35',
-      secBox:s.sec?'[×]':'[ ]', compBox:s.comp?'[×]':'[ ]', doneBox:s.hideDone?'[×]':'[ ]',
-      doneCount:s.done.length?'('+s.done.length+')':'',
-      toggleHideDone:()=>this.set({hideDone:!s.hideDone}),
-      showThemes:s.themesOpen&&s.ready, themesHidden:!s.themesOpen&&s.ready,
-      subColor:s.sub?INK:'#8a8375', theme2Color:s.theme2?INK:'#8a8375',
-      years:['2017','2018','2019','2020','2021','2022','2023','2024','2025','2026'].map(v=>({v})),
-      onQ:ev=>this.set({q:ev.target.value}),
-      onQi:ev=>this.setState({qi:ev.target.value, limitInv:80}),
-      onQs:ev=>this.setState({qs:ev.target.value, limitSer:60}),
-      onSort:ev=>this.setState({sort:ev.target.value}),
-      onSortInv:ev=>this.setState({sortInv:ev.target.value}),
-      onProf:ev=>this.setState({prof:ev.target.value, limitInv:80}),
-      onY1:ev=>this.set({y1:ev.target.value}),
-      onY2:ev=>this.set({y2:ev.target.value}),
-      onDurMin:ev=>this.set({durMin:+ev.target.value, dur:'long'}),
-      onTheme:ev=>this.set({theme:ev.target.value, sub:''}),
-      onTheme2:ev=>this.set({theme2:ev.target.value}),
-      onSub:ev=>this.set({sub:ev.target.value}),
-      onSerie:ev=>this.set({serie:ev.target.value}),
-      toggleSec:()=>this.set({sec:!s.sec}),
-      toggleComp:()=>this.set({comp:!s.comp}),
-      clearInvite:()=>this.set({invite:''}),
-      hideThemes:()=>this.setState({themesOpen:false}),
-      openThemes:()=>this.setState({themesOpen:true}),
-      more:()=>this.setState({limit:s.limit+40}),
-      moreInv:()=>this.setState({limitInv:s.limitInv+80}),
-      moreSer:()=>this.setState({limitSer:s.limitSer+60}),
-      reset:()=>this.setState({q:'',theme:'',theme2:'',sub:'',serie:'',invite:'',dur:'long',durMin:45,y1:'2017',y2:'2026',limit:40,comp:false,sec:false,open:null,themesOpen:true}),
-      clearQueue:()=>{ try{ localStorage.setItem('evleco:queue','[]'); }catch(err){} this.setState({queue:[]}); },
-      exportListe:()=>this.exportListe(),
-      importListe:()=>this.importListe(),
-      tabs:[], themeOpts:[{v:'',l:'Tous les thèmes'}], theme2Opts:[{v:'',l:'Croiser avec un second thème…'}],
-      subOpts:[{v:'',l:'— tous les sous-thèmes —'}], serieOpts:[{v:'',l:'Toutes les séries'}],
-      profOpts:[{v:'',l:'Toutes les professions'}],
-      themeBars:[], chips:[], rows:[], invRows:[], serRows:[], queueRows:[], stars:[],
-      nResults:'—', totalHours:'', overviewNote:'', nInv:'', nSer:'', nQueue:0, queueHours:'',
-      hasMore:false, hasMoreInv:false, hasMoreSer:false, moreLabel:'', noResults:false,
-      queueEmpty:s.queue.length===0, randomPick:()=>{}, notReady:!s.ready, nDoneLabel:''
-    };
-    if(!s.ready||!this.eps) return base;
-
-    const eps=this.eps, tax=this.tax;
-    const list=this.filtered();
-    const totalSec=list.reduce((a,e)=>a+e.dur,0);
-    const nLong=eps.filter(e=>e.dur>=2700).length;
-
-    base.tabs=[
-      {k:'eps',label:'Épisodes',count:this.num(list.length)},
-      {k:'inv',label:'Index des invités',count:this.num(this.inv.length)},
-      {k:'ser',label:'Séries',count:this.num(this.ser.length)},
-      {k:'queue',label:'À écouter',count:this.num(s.queue.length)}
-    ].map(t=>({label:t.label,count:t.count,bb:(s.tab===t.k?'2px solid '+INK:'2px solid transparent'),col:(s.tab===t.k?INK:MUT),on:()=>this.setState({tab:t.k})}));
-
-    base.durOpts=[
-      {v:'long',label:'Formats longs',count:this.num(nLong)},
-      {v:'court',label:'Courts < 45 min',count:this.num(eps.length-nLong)},
-      {v:'',label:'Toutes durées',count:this.num(eps.length)}
-    ].map(d=>({label:d.label,count:d.count,
-      bg:s.dur===d.v?INK:PAPER, fg:s.dur===d.v?PAPER:'#4b463a', bd:s.dur===d.v?INK:LINE,
-      on:()=>this.set({dur:d.v, durMin:d.v==='long'?(s.durMin||45):s.durMin})}));
-
-    base.themeOpts=[{v:'',l:'Tous les thèmes'}].concat(tax.map(t=>({v:t.th,l:t.th+'  ('+t.n+')'})));
-    base.theme2Opts=[{v:'',l:'Croiser avec un second thème…'}].concat(tax.map(t=>({v:t.th,l:'+ '+t.th})));
-    const cur=tax.find(t=>t.th===s.theme);
-    base.subOpts=[{v:'',l:cur?'— tous les sous-thèmes —':'— choisir un thème d’abord —'}]
-      .concat(cur?cur.subs.map(x=>({v:x.st,l:x.st+'  ('+x.n+')'})):[]);
-    base.serieOpts=[{v:'',l:'Toutes les séries'}]
-      .concat(this.ser.slice().sort((a,b)=>b.n-a.n).map(x=>({v:x.s,l:x.s+'  ('+x.n+')'})));
-    base.profOpts=[{v:'',l:'Toutes les professions'}].concat(PROFS.map(p=>({v:p,l:p})));
-
-    const maxTh=Math.max.apply(null,tax.map(t=>t.n));
-    base.themeBars=tax.slice().sort((a,b)=>b.n-a.n).map(t=>({
-      label:t.th, count:t.n, w:Math.round(t.n/maxTh*100),
-      fg:s.theme===t.th?RED:INK, bar:s.theme===t.th?RED:INK,
-      on:()=>this.set({theme:s.theme===t.th?'':t.th, sub:''})
-    }));
-    base.overviewNote=this.num(eps.length)+' épisodes classés';
-
-    const chips=[];
-    if(s.q) chips.push({label:'« '+s.q+' »', on:()=>this.set({q:''})});
-    if(s.dur==='long') chips.push({label:'≥ '+s.durMin+' min', on:()=>this.set({dur:''})});
-    if(s.dur==='court') chips.push({label:'moins de 45 min', on:()=>this.set({dur:''})});
-    if(s.theme) chips.push({label:s.theme, on:()=>this.set({theme:'',sub:''})});
-    if(s.sub) chips.push({label:s.sub, on:()=>this.set({sub:''})});
-    if(s.theme2) chips.push({label:'+ '+s.theme2, on:()=>this.set({theme2:''})});
-    if(s.sec) chips.push({label:'thèmes secondaires inclus', on:()=>this.set({sec:false})});
-    if(s.serie) chips.push({label:'série '+s.serie, on:()=>this.set({serie:''})});
-    if(s.comp) chips.push({label:'séries de 3 volets et plus', on:()=>this.set({comp:false})});
-    if(s.invite) chips.push({label:s.invite, on:()=>this.set({invite:''})});
-    if(s.y1!=='2017'||s.y2!=='2026') chips.push({label:s.y1+'–'+s.y2, on:()=>this.set({y1:'2017',y2:'2026'})});
-    base.chips=chips;
-
-    const openIdx=s.open==null?-1:list.findIndex(e=>e.id===s.open);
-    const eff=Math.max(s.limit, openIdx+1);
-    base.nResults=this.num(list.length);
-    base.totalHours=this.fmtHours(totalSec);
-    base.rows=list.slice(0,eff).map(e=>this.row(e));
-    base.noResults=list.length===0;
-    base.hasMore=list.length>eff;
-    base.moreLabel='Afficher 40 épisodes de plus  ('+this.num(Math.max(0,list.length-eff))+' restants)';
-    base.randomPick=()=>{ if(list.length){ const e=list[Math.floor(Math.random()*list.length)]; this.setState({open:e.id}); this.focus(e.id); } };
-    if(s.hideDone) base.chips.push({label:'écoutés masqués', on:()=>this.set({hideDone:false})});
-
-    let inv=this.inv;
-    const qi=s.qi.trim().toLowerCase();
-    if(qi) inv=inv.filter(g=>(g.n+' '+(g.q||'')).toLowerCase().indexOf(qi)>=0);
-    if(s.prof) inv=inv.filter(g=>g.p===s.prof);
-    inv=inv.slice().sort(s.sortInv==='az'?(a,b)=>a.n.localeCompare(b.n,'fr')
-      :s.sortInv==='prof'?(a,b)=>(a.p||'').localeCompare(b.p||'','fr')||b.eps.length-a.eps.length
-      :(a,b)=>b.eps.length-a.eps.length||a.n.localeCompare(b.n,'fr'));
-    base.nInv=this.num(inv.length);
-    base.invRows=inv.slice(0,s.limitInv).map(g=>({
-      n:g.n, q:g.q||'—', p:g.p||'Autre / non précisé', nb:g.eps.length,
-      c:g.eps.length>=5?RED:MUT,
-      on:()=>this.setState({invite:g.n, tab:'eps', limit:40, open:null, themesOpen:false, dur:'', q:'', theme:'', sub:'', serie:''})
-    }));
-    base.hasMoreInv=inv.length>s.limitInv;
-
-    base.stars=this.inv.slice(0,34).map((g,i)=>({
-      x:((i%12)*8.2+((i*37)%5)).toFixed(1), y:(Math.floor(i/12)*31+((i*17)%14)).toFixed(1),
-      d:Math.round(10+g.eps.length*1.7), c:i%7===0?RED:(i%3===0?'#4b463a':'#b6ae9c')
-    }));
-
-    let ser=this.ser;
-    const qs=s.qs.trim().toLowerCase();
-    if(qs) ser=ser.filter(x=>x.s.toLowerCase().indexOf(qs)>=0);
-    base.nSer=this.num(ser.length);
-    base.serRows=ser.slice(0,s.limitSer).map(x=>({
-      s:x.s, th:x.th||'—',
-      meta:x.n+' épisodes · '+x.d1.slice(0,4)+(x.d1.slice(0,4)===x.d2.slice(0,4)?'':' → '+x.d2.slice(0,4)),
-      on:()=>this.setState({serie:x.s, tab:'eps', limit:40, open:null, themesOpen:false, dur:'', sort:'da', q:'', theme:'', sub:'', invite:''})
-    }));
-    base.hasMoreSer=ser.length>s.limitSer;
-
-    const qrows=s.queue.map(id=>eps[id]).filter(Boolean);
-    base.nQueue=qrows.length;
-    base.queueHours=this.fmtHours(qrows.reduce((a,e)=>a+e.dur,0));
-    base.queueEmpty=qrows.length===0;
-    base.queueRows=qrows.map(e=>({
-      dateFr:this.fmtDate(e.d), titre:this.clean(e).titre, url:e.u,
-      guests:(e.inv||[]).map(x=>x.n).join(', ')||'Sans invité crédité',
-      mins:Math.round(e.dur/60), queue:()=>this.toggleQueue(e.id), done:()=>this.toggleDone(e.id)
-    }));
-    base.nDoneLabel=s.done.length? this.num(s.done.length)+' épisodes marqués écoutés' : 'Aucun épisode marqué pour l’instant';
-
-    return base;
-  }
+/* ---------- stockage ---------- */
+function lsGet(k,fb){ try{ var v=localStorage.getItem(k); return v==null?fb:JSON.parse(v); }catch(e){ return fb; } }
+function lsSet(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+function saveFilters(){
+  lsSet('evleco:filtres',{q:S.q,theme:S.theme,theme2:S.theme2,sub:S.sub,serie:S.serie,invite:S.invite,
+    dur:S.dur,durMin:S.durMin,y1:S.y1,y2:S.y2,sort:S.sort,comp:S.comp,sec:S.sec,hideDone:S.hideDone,themesOpen:S.themesOpen});
 }
 
+/* ---------- utilitaires ---------- */
+function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function num(n){ return Number(n).toLocaleString('fr-FR').replace(/\u202f|\u00a0/g,' '); }
+function isMob(){ return window.innerWidth<=MOB_MAX; }
+function fmtDate(d){ return d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(0,4); }
+function fmtShort(d){ return d.slice(8,10)+'.'+d.slice(5,7)+'.'+d.slice(2,4); }
+function fmtHours(sec){ var h=Math.floor(sec/3600), m=Math.round(sec%3600/60); return h? h+' h '+String(m<10?'0'+m:m) : m+' min'; }
+function clean(e){
+  var titre=e.t, n='';
+  if(e.s && e.t.indexOf(e.s)===0){
+    var i=e.t.indexOf('·');
+    if(i>0){ n=e.t.slice(e.s.length,i).trim(); titre=e.t.slice(i+1).trim(); }
+  }
+  return {titre:titre, num:n};
+}
+function guestsOf(e){ return (e.inv||[]).map(function(g){return g.n;}).join(', ') || 'Sans invité crédité'; }
+
+/* ---------- filtrage ---------- */
+function filtered(){
+  var q=S.q.trim().toLowerCase(), y1=+S.y1, y2=+S.y2, out=[], hide=null, i, e, y;
+  if(S.hideDone){ hide={}; for(i=0;i<S.done.length;i++) hide[S.done[i]]=1; }
+  for(i=0;i<D.eps.length;i++){
+    e=D.eps[i];
+    if(hide && hide[e.id]) continue;
+    y=+e.d.slice(0,4);
+    if(y<y1||y>y2) continue;
+    if(S.dur==='long'){ if(e.dur<S.durMin*60) continue; }
+    else if(S.dur==='court'){ if(e.dur>=2700) continue; }
+    if(S.theme){ if(!(e.th===S.theme || (S.sec && (e.ts||[]).indexOf(S.theme)>=0))) continue; }
+    if(S.sub && e.st!==S.sub) continue;
+    if(S.theme2){ if(!(e.th===S.theme2 || (e.ts||[]).indexOf(S.theme2)>=0)) continue; }
+    if(S.serie && e.s!==S.serie) continue;
+    if(S.comp && (!e.s || (D.serieCount[e.s]||0)<3)) continue;
+    if(S.invite && !(e.inv||[]).some(function(g){return g.n===S.invite;})) continue;
+    if(q && D.idx[i].indexOf(q)<0) continue;
+    out.push(e);
+  }
+  var cmp={
+    dd:function(a,b){return b.d.localeCompare(a.d);},
+    da:function(a,b){return a.d.localeCompare(b.d);},
+    dur:function(a,b){return b.dur-a.dur;},
+    t:function(a,b){return a.t.localeCompare(b.t,'fr');}
+  }[S.sort];
+  return out.sort(cmp);
+}
+function nearOf(e){
+  var pool=D.eps.filter(function(x){ return x.id!==e.id && ((x.s&&x.s===e.s) || x.st===e.st); });
+  var t0=new Date(e.d).getTime();
+  pool.sort(function(a,b){
+    var as=(a.s&&a.s===e.s)?0:1, bs=(b.s&&b.s===e.s)?0:1;
+    if(as!==bs) return as-bs;
+    return Math.abs(new Date(a.d).getTime()-t0)-Math.abs(new Date(b.d).getTime()-t0);
+  });
+  return pool.slice(0,4);
+}
+function activeCount(){
+  var n=0;
+  if(S.q) n++; if(S.dur) n++; if(S.theme) n++; if(S.sub) n++; if(S.theme2) n++;
+  if(S.sec) n++; if(S.serie) n++; if(S.comp) n++; if(S.invite) n++; if(S.hideDone) n++;
+  if(S.y1!=='2017'||S.y2!=='2026') n++;
+  return n;
+}
+function chipList(){
+  var c=[];
+  if(S.q) c.push(['q','« '+S.q+' »']);
+  if(S.dur==='long') c.push(['dur','≥ '+S.durMin+' min']);
+  if(S.dur==='court') c.push(['dur','moins de 45 min']);
+  if(S.theme) c.push(['theme',S.theme]);
+  if(S.sub) c.push(['sub',S.sub]);
+  if(S.theme2) c.push(['theme2','+ '+S.theme2]);
+  if(S.sec) c.push(['sec','thèmes secondaires inclus']);
+  if(S.serie) c.push(['serie','série '+S.serie]);
+  if(S.comp) c.push(['comp','séries de 3 volets et plus']);
+  if(S.invite) c.push(['invite',S.invite]);
+  if(S.y1!=='2017'||S.y2!=='2026') c.push(['years',S.y1+'–'+S.y2]);
+  if(S.hideDone) c.push(['hideDone','écoutés masqués']);
+  return c;
+}
+
+/* ---------- actions ---------- */
+function set(patch,keepThemes){
+  for(var k in patch) S[k]=patch[k];
+  S.limit=40;
+  if(!keepThemes) S.themesOpen=false;
+  saveFilters(); render();
+}
+function toggleQueue(id){
+  var i=S.queue.indexOf(id);
+  if(i>=0) S.queue.splice(i,1); else S.queue.push(id);
+  lsSet('evleco:queue',S.queue); render();
+}
+function toggleDone(id){
+  var i=S.done.indexOf(id);
+  if(i>=0) S.done.splice(i,1); else S.done.push(id);
+  S.queue=S.queue.filter(function(x){ return S.done.indexOf(x)<0; });
+  lsSet('evleco:done',S.done); lsSet('evleco:queue',S.queue); render();
+}
+function focusEp(id){
+  setTimeout(function(){
+    var el=document.getElementById('ep-'+id);
+    if(el) window.scrollTo({top:window.scrollY+el.getBoundingClientRect().top-70,behavior:'smooth'});
+  },80);
+}
+function resetAll(){
+  S.q=''; S.theme=''; S.theme2=''; S.sub=''; S.serie=''; S.invite='';
+  S.dur='long'; S.durMin=45; S.y1='2017'; S.y2='2026'; S.limit=40;
+  S.comp=false; S.sec=false; S.open=null; S.themesOpen=true; S.hideDone=false;
+  saveFilters(); render();
+}
+function exportListe(){
+  var url=function(id){ return (D.eps[id]&&D.eps[id].u)||null; };
+  var payload={format:"entendez-vous-leco/liste",version:1,exporte:new Date().toISOString().slice(0,10),
+    aEcouter:S.queue.map(url).filter(Boolean), ecoutes:S.done.map(url).filter(Boolean)};
+  try{
+    var blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
+    var a=document.createElement('a');
+    a.href=URL.createObjectURL(blob); a.download='ma-liste-entendez-vous-leco.json';
+    document.body.appendChild(a); a.click();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },0);
+  }catch(e){ alert("L'export n'a pas pu être lancé sur ce navigateur."); }
+}
+function importListe(){
+  var inp=document.createElement('input');
+  inp.type='file'; inp.accept='application/json,.json';
+  inp.onchange=function(){
+    var f=inp.files&&inp.files[0]; if(!f) return;
+    var r=new FileReader();
+    r.onload=function(){
+      try{
+        var d=JSON.parse(String(r.result)), byUrl={};
+        D.eps.forEach(function(e){ if(e.u) byUrl[e.u]=e.id; });
+        var map=function(l){ return (Array.isArray(l)?l:[]).map(function(u){ return byUrl[u]; }).filter(function(x){ return x!==undefined; }); };
+        var q=map(d.aEcouter), dn=map(d.ecoutes);
+        if(!q.length && !dn.length){ alert("Aucun épisode reconnu dans ce fichier."); return; }
+        var uniq=function(a){ return a.filter(function(x,i){ return a.indexOf(x)===i; }); };
+        S.done=uniq(S.done.concat(dn));
+        S.queue=uniq(S.queue.concat(q)).filter(function(x){ return S.done.indexOf(x)<0; });
+        lsSet('evleco:queue',S.queue); lsSet('evleco:done',S.done);
+        S.tab='queue'; render();
+        alert(q.length+' épisode(s) ajouté(s) à la file, '+dn.length+' marqué(s) écouté(s).');
+      }catch(e){ alert("Ce fichier n'est pas une liste « Entendez-vous l'éco ? » valide."); }
+    };
+    r.readAsText(f);
+  };
+  inp.click();
+}
+
+/* ---------- fragments partagés ---------- */
+function optList(opts,cur){
+  return opts.map(function(o){
+    return '<option value="'+esc(o[0])+'"'+(o[0]===cur?' selected':'')+'>'+esc(o[1])+'</option>';
+  }).join('');
+}
+function themeOpts(){
+  var o=[['','Tous les thèmes']];
+  (D.tax||[]).forEach(function(t){ o.push([t.th,t.th+'  ('+t.n+')']); });
+  return o;
+}
+function theme2Opts(){
+  var o=[['','Croiser avec un second thème…']];
+  (D.tax||[]).forEach(function(t){ o.push([t.th,'+ '+t.th]); });
+  return o;
+}
+function subOpts(){
+  var cur=null;
+  (D.tax||[]).forEach(function(t){ if(t.th===S.theme) cur=t; });
+  var o=[['',cur?'— tous les sous-thèmes —':'— choisir un thème d’abord —']];
+  if(cur) cur.subs.forEach(function(x){ o.push([x.st,x.st+'  ('+x.n+')']); });
+  return o;
+}
+function serieOpts(){
+  var o=[['','Toutes les séries']];
+  (D.ser||[]).slice().sort(function(a,b){ return b.n-a.n; }).forEach(function(x){ o.push([x.s,x.s+'  ('+x.n+')']); });
+  return o;
+}
+function profOpts(){
+  var o=[['','Toutes les professions']];
+  PROFS.forEach(function(p){ o.push([p,p]); });
+  return o;
+}
+function yearSel(which,cur){
+  return '<select data-a="'+which+'" style="flex:1;min-width:0;font:400 14px/1.2 Newsreader,serif;min-height:44px">'
+    +optList(YEARS.map(function(y){return [y,y];}),cur)+'</select>';
+}
+function box(on){ return on?'[×]':'[ ]'; }
+function sortSel(compact){
+  return '<select data-a="sort" style="border:none;background:none;padding:'+(compact?'6px 0':'4px 0')
+    +';font:400 '+(compact?'12.5px':'13px')+'/1 Newsreader,serif;font-style:italic;color:#6f6859'+(compact?';max-width:46%':'')+'">'
+    +optList([['dd',compact?'Plus récents':"Les plus récents d'abord"],['da',compact?'Plus anciens':"Les plus anciens d'abord"],
+      ['dur',compact?'Plus longs':"Les plus longs d'abord"],['t','Titre A → Z']],S.sort)+'</select>';
+}
+function filtersBody(mobile){
+  var pad=mobile?'22px 0 9px':'26px 0 10px';
+  var lab=function(t,first){ return '<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:'+(first?(mobile?'16px 0 9px':'0 0 10px'):pad)+'">'+t+'</div>'; };
+  var nLong=D.eps.filter(function(e){return e.dur>=2700;}).length;
+  var durs=[['long','Formats longs — 45 min et plus',nLong],['court','Courts — moins de 45 min',D.eps.length-nLong]];
+  var h='';
+  h+=lab('Durée',true);
+  h+='<div style="display:flex;flex-direction:column;gap:6px">'+durs.map(function(d){
+    var on=S.dur===d[0];
+    return '<button data-a="dur" data-v="'+d[0]+'" style="display:flex;justify-content:space-between;align-items:baseline;padding:'
+      +(mobile?'12px':'8px 11px')+';min-height:'+(mobile?'46px':'0')+';background:'+(on?INK:PAPER)+';color:'+(on?PAPER:'#4b463a')
+      +';border:1px solid '+(on?INK:LINE)+';font:400 '+(mobile?'15px':'14.5px')+'/1.15 Newsreader,serif">'
+      +'<span>'+d[1]+'</span><span style="font:400 11px/1 \'IBM Plex Mono\',monospace;opacity:.7">'+num(d[2])+'</span></button>';
+  }).join('')+'</div>';
+  h+=lab('Période');
+  h+='<div style="display:flex;gap:9px;align-items:center">'+yearSel('y1',S.y1)+'<span style="color:#a49c8b">—</span>'+yearSel('y2',S.y2)+'</div>';
+  h+=lab('Thème');
+  h+='<select data-a="theme" style="width:100%;font:400 14px/1.2 Newsreader,serif;min-height:44px">'+optList(themeOpts(),S.theme)+'</select>';
+  h+='<select data-a="sub" style="width:100%;margin-top:9px;font:400 14px/1.2 Newsreader,serif;min-height:44px;color:'+(S.sub?INK:MUT)+'">'+optList(subOpts(),S.sub)+'</select>';
+  h+='<select data-a="theme2" style="width:100%;margin-top:9px;font:400 14px/1.2 Newsreader,serif;min-height:44px;color:'+(S.theme2?INK:MUT)+'">'+optList(theme2Opts(),S.theme2)+'</select>';
+  h+='<button data-a="sec" style="display:flex;gap:9px;align-items:baseline;margin-top:12px;min-height:42px;font:400 '+(mobile?'14px':'13.5px')+'/1.35 Newsreader,serif;color:#4b463a">'
+    +'<span style="flex:none;white-space:nowrap;font:400 13px/1.2 \'IBM Plex Mono\',monospace;color:'+RED+'">'+box(S.sec)+'</span><span>Compter aussi les thèmes secondaires</span></button>';
+  h+=lab('Série');
+  h+='<select data-a="serie" style="width:100%;font:400 14px/1.2 Newsreader,serif;min-height:44px">'+optList(serieOpts(),S.serie)+'</select>';
+  h+='<button data-a="comp" style="display:flex;gap:9px;align-items:baseline;margin-top:12px;min-height:42px;font:400 '+(mobile?'14px':'13.5px')+'/1.35 Newsreader,serif;color:#4b463a">'
+    +'<span style="flex:none;white-space:nowrap;font:400 13px/1.2 \'IBM Plex Mono\',monospace;color:'+RED+'">'+box(S.comp)+'</span><span>Uniquement les épisodes de série (≥ 3 volets)</span></button>';
+  h+=lab('Écoute');
+  h+='<button data-a="hideDone" style="display:flex;gap:9px;align-items:baseline;min-height:42px;font:400 '+(mobile?'14px':'13.5px')+'/1.35 Newsreader,serif;color:#4b463a">'
+    +'<span style="flex:none;white-space:nowrap;font:400 13px/1.2 \'IBM Plex Mono\',monospace;color:'+RED+'">'+box(S.hideDone)+'</span>'
+    +'<span>Masquer ce que j’ai déjà écouté <span style="color:#a49c8b">'+(S.done.length?'('+S.done.length+')':'')+'</span></span></button>';
+  if(S.invite){
+    h+=lab('Invité');
+    h+='<button data-a="clearInvite" style="display:flex;justify-content:space-between;gap:8px;width:100%;border:1px solid '+RED+';color:'+RED
+      +';padding:'+(mobile?'11px':'7px 11px')+';min-height:44px;font:400 14px/1.2 Newsreader,serif"><span>'+esc(S.invite)+'</span><span>✕</span></button>';
+  }
+  h+='<button data-a="reset" style="display:block;width:100%;margin-top:'+(mobile?'20px':'28px')+';border-top:1px solid '+LINE
+    +';padding-top:15px;min-height:44px;text-align:center;font:400 13px/1.4 Newsreader,serif;font-style:italic;color:'+MUT+'">Réinitialiser tous les filtres</button>';
+  return h;
+}
+
+/* ---------- vue mobile ---------- */
+function mobileView(){
+  var list=S.ready?filtered():[];
+  var nf=activeCount(), h='';
+  var tabTitle={eps:'Épisodes',inv:'Index des invités',ser:'Séries',queue:'À écouter'}[S.tab];
+
+  h+='<div style="max-width:560px;margin:0 auto;background:'+PAPER+';padding-bottom:78px">';
+
+  /* en-tête collé */
+  h+='<header style="position:sticky;top:0;z-index:12;background:'+PAPER+';border-bottom:1px solid '+INK+';padding:11px 18px 10px">';
+  h+='<div style="display:flex;align-items:baseline;justify-content:space-between;gap:12px">'
+    +'<button data-a="tab" data-v="eps" style="font:400 15px/1.1 Newsreader,serif;letter-spacing:-.01em">Entendez-vous l\'éco&nbsp;?</button>'
+    +'<span style="font:400 9.5px/1 Archivo,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:'+MUT+'">'+tabTitle+'</span></div>';
+
+  if(S.tab==='eps'){
+    h+='<div style="display:flex;align-items:center;gap:9px;margin-top:11px;border:1px solid '+INK+';background:#fffdf6;padding:0 11px;min-height:46px;box-shadow:2px 2px 0 #e7e1d3">'
+      +'<span style="flex:none;font:400 15px/1 \'IBM Plex Mono\',monospace">⌕</span>'
+      +'<input type="search" data-a="q" value="'+esc(S.q)+'" placeholder="dette, Piketty, Rungis…" aria-label="Rechercher un épisode" style="flex:1;min-width:0;border:none;background:none;padding:12px 0;font:400 16px/1.2 Newsreader,serif">'
+      +(S.q?'<button data-a="clearQ" aria-label="Vider la recherche" style="flex:none;padding:4px 2px;min-height:38px;font:400 13px/1 \'IBM Plex Mono\',monospace;color:'+RED+'">✕</button>':'')
+      +'</div>';
+
+    h+='<div style="display:flex;align-items:baseline;gap:10px;margin-top:10px">'
+      +'<span style="flex:1;min-width:0;font:400 14px/1.2 Newsreader,serif"><b style="font-weight:600">'+num(list.length)+'</b> <span style="color:#6f6859">ép. · '
+      +fmtHours(list.reduce(function(a,e){return a+e.dur;},0))+'</span></span>'+sortSel(true)+'</div>';
+
+    /* une seule ligne de puces défilante */
+    var chip=function(label,mark,act,attrs){
+      return '<button '+attrs+' style="flex:none;display:flex;align-items:center;gap:6px;padding:0 12px;min-height:38px;border:1px solid '
+        +(act?INK:LINE)+';background:'+(act?INK:PAPER)+';color:'+(act?PAPER:'#4b463a')+';font:400 12.5px/1 Archivo,sans-serif;white-space:nowrap">'
+        +esc(label)+'<span style="font:400 9.5px/1 \'IBM Plex Mono\',monospace;opacity:.7">'+mark+'</span></button>';
+    };
+    var selChip=function(label,act,action,opts,cur){
+      return '<span style="flex:none;position:relative;display:flex;align-items:center;border:1px solid '+(act?INK:LINE)+';background:'+(act?INK:PAPER)
+        +';min-height:38px;padding:0 10px">'
+        +'<span style="font:400 12.5px/1 Archivo,sans-serif;color:'+(act?PAPER:'#4b463a')+';white-space:nowrap">'+esc(label)+'</span>'
+        +'<span style="font:400 9.5px/1 \'IBM Plex Mono\',monospace;color:'+(act?PAPER:'#4b463a')+';opacity:.7;margin-left:6px">▾</span>'
+        +'<select data-a="'+action+'" aria-label="'+esc(label)+'" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;border:none;padding:0">'
+        +optList(opts,cur)+'</select></span>';
+    };
+    h+='<div style="position:relative;margin-top:10px">';
+    h+='<div class="scroll-x" style="display:flex;gap:7px;padding-bottom:2px">';
+    h+=chip(S.dur==='long'?'Formats longs':(S.dur==='court'?'Courts':'Durée'),'▾',!!S.dur,'data-a="durMenu"');
+    h+=selChip(S.theme||'Thèmes',!!S.theme,'theme',themeOpts(),S.theme);
+    if(S.theme) h+=selChip(S.sub||'Sous-thème',!!S.sub,'sub',subOpts(),S.sub);
+    h+=selChip(S.serie?'Série choisie':'Séries',!!S.serie,'serie',serieOpts(),S.serie);
+    h+=chip('Tous les filtres',nf?'('+nf+')':'',false,'data-a="drawer"');
+    h+='</div>';
+    if(S.durMenu){
+      var nLong=D.eps?D.eps.filter(function(e){return e.dur>=2700;}).length:0;
+      var opts=[['long','Formats longs',nLong],['court','Courts — moins de 45 min',D.eps?D.eps.length-nLong:0],['','Peu importe',D.eps?D.eps.length:0]];
+      h+='<div style="position:absolute;left:0;top:42px;z-index:14;background:'+PAPER+';border:1px solid '+INK
+        +';box-shadow:3px 3px 0 rgba(22,21,15,.14);min-width:224px;animation:fdIn .14s ease-out">';
+      h+=opts.map(function(o,i){
+        var on=S.dur===o[0];
+        return '<button data-a="dur" data-v="'+o[0]+'" style="display:flex;justify-content:space-between;align-items:baseline;gap:14px;width:100%;padding:11px 13px;min-height:44px;border-bottom:'
+          +(i<2?'1px solid '+LINE:'none')+';background:'+(on?INK:PAPER)+';color:'+(on?PAPER:'#4b463a')+';font:400 14px/1.15 Newsreader,serif">'
+          +'<span>'+o[1]+'</span><span style="font:400 10.5px/1 \'IBM Plex Mono\',monospace;opacity:.65">'+num(o[2])+'</span></button>';
+      }).join('');
+      h+='</div>';
+    }
+    h+='</div>';
+
+    var chips=chipList();
+    if(chips.length){
+      h+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px">'+chips.map(function(c){
+        return '<button data-a="unchip" data-v="'+c[0]+'" style="border:1px solid '+RED+';color:'+RED
+          +';padding:5px 10px;min-height:32px;font:400 11.5px/1.2 Archivo,sans-serif;white-space:nowrap">'+esc(c[1])+' ✕</button>';
+      }).join('')+'</div>';
+    }
+  }
+  h+='</header>';
+
+  if(!S.ready){
+    h+='<div style="margin:40px 18px;border:1px dashed '+LINE+';padding:44px 20px;text-align:center;font:400 15px/1.6 Newsreader,serif;font-style:italic;color:#a49c8b">Chargement de l’archive — 1 747 épisodes et leurs résumés complets…</div>';
+    h+='</div>'; return h;
+  }
+
+  if(S.tab==='eps'){
+    var openIdx=S.open==null?-1:list.findIndex(function(e){return e.id===S.open;});
+    var eff=Math.max(S.limit,openIdx+1);
+    var shown=list.slice(0,eff);
+    h+=shown.map(function(e){
+      var c=clean(e), inQ=S.queue.indexOf(e.id)>=0, isDone=S.done.indexOf(e.id)>=0;
+      var long=e.dur>=2700;
+      var sw=(S.swipe&&S.swipe.id===e.id)?S.swipe.dx:0;
+      var swBg=Math.abs(sw)>56?RED:INK;
+      return '<div id="ep-'+e.id+'" data-row="'+e.id+'" style="position:relative;border-bottom:1px solid '+LINE+';overflow:hidden;background:'+swBg+'">'
+        +'<span style="position:absolute;right:16px;top:50%;transform:translateY(-50%);font:500 11px/1 Archivo,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:'+PAPER
+        +';opacity:'+Math.min(1,Math.abs(sw)/60)+'">'+(inQ?'retirer de la file':'à écouter')+'</span>'
+        +'<button data-a="open" data-v="'+e.id+'" style="position:relative;display:flex;width:100%;gap:11px;padding:10px 18px;align-items:baseline;min-height:44px;background:'+PAPER
+        +';transform:'+(sw?'translateX('+sw+'px)':'none')+'">'
+        +'<span style="flex:none;width:52px;font:400 10px/1.45 \'IBM Plex Mono\',monospace;color:'+MUT+'">'+fmtShort(e.d)+'</span>'
+        +'<span style="flex:1;min-width:0;font:500 15px/1.3 Newsreader,serif;color:'+(isDone?'#a49c8b':(long?INK:'#6f6859'))+'">'+esc(c.titre)
+        +(inQ?'<span style="font:400 11px/1 \'IBM Plex Mono\',monospace;color:'+RED+'"> ●</span>':'')+'</span>'
+        +'<span style="flex:none;font:500 14px/1.2 Newsreader,serif;color:'+(long?INK:'#a49c8b')+';white-space:nowrap">'+Math.round(e.dur/60)
+        +'<span style="font-size:10.5px;color:'+MUT+'"> min</span></span>'
+        +'</button></div>';
+    }).join('');
+    if(!list.length) h+='<div style="margin:34px 18px;border:1px dashed '+LINE+';padding:44px 20px;text-align:center;font:400 15px/1.5 Newsreader,serif;font-style:italic;color:'+MUT+'">Aucun épisode ne répond à ces critères.</div>';
+    if(list.length>eff) h+='<button data-a="more" style="display:block;width:calc(100% - 36px);margin:22px 18px 30px;border:1px solid '+LINE
+      +';padding:15px;text-align:center;font:400 14px/1 Newsreader,serif;color:#4b463a;min-height:50px">Afficher 40 épisodes de plus  ('+num(list.length-eff)+' restants)</button>';
+  }
+
+  if(S.tab==='inv') h+=invitesBody(true);
+  if(S.tab==='ser') h+=seriesBody(true);
+  if(S.tab==='queue') h+=queueBody(true);
+
+  h+='<footer style="border-top:1px solid '+LINE+';padding:18px 18px 26px;font:400 11px/1.6 Archivo,sans-serif;color:#a49c8b;text-align:center">'
+    +'Données extraites de radiofrance.fr en août 2026 · les liens « Écouter » ouvrent la page officielle.'
+    +'<div style="margin-top:8px;color:#b8b1a1">Projet personnel et indépendant, sans lien avec Radio France ni France Culture. Les titres, résumés et enregistrements sont la propriété de Radio France&nbsp;; ils sont repris ici à des fins de documentation et d’orientation vers les pages d’écoute officielles. Retrait sur simple demande.</div></footer>';
+
+  /* barre du bas */
+  var tabs=[['eps','Épisodes',num(list.length)],['inv','Invités',num(D.inv.length)],['ser','Séries',num(D.ser.length)],['queue','À écouter',num(S.queue.length)]];
+  h+='<nav style="position:fixed;bottom:0;left:0;right:0;z-index:20;display:flex;background:'+INK+'">'+tabs.map(function(t){
+    var on=S.tab===t[0];
+    return '<button data-a="tab" data-v="'+t[0]+'" style="flex:1;min-height:56px;padding:9px 4px 10px;text-align:center;background:'+(on?'#241f16':'transparent')
+      +';color:'+(on?PAPER:MUT)+';border-top:2px solid '+(on?'#f0b429':'transparent')+'">'
+      +'<span style="display:block;font:500 11.5px/1.2 Archivo,sans-serif">'+t[1]+'</span>'
+      +'<span style="display:block;font:400 10px/1.2 \'IBM Plex Mono\',monospace;color:'+(on?'#f0b429':'#5d574a')+';margin-top:3px">'+t[2]+'</span></button>';
+  }).join('')+'</nav>';
+
+  h+='</div>';
+
+  /* fiche plein écran */
+  if(S.open!=null && D.eps[S.open]) h+=sheet(D.eps[S.open]);
+
+  /* tiroir « tous les filtres » */
+  if(S.drawer){
+    h+='<div style="position:fixed;inset:0;z-index:40">'
+      +'<div data-a="closeDrawer" style="position:absolute;inset:0;background:rgba(22,21,15,.42)"></div>'
+      +'<div style="position:absolute;left:0;right:0;bottom:0;max-height:86%;background:'+PAPER+';border-top:2px solid '+INK
+      +';overflow:auto;padding:16px 18px 26px;animation:shIn .24s ease-out;-webkit-overflow-scrolling:touch">'
+      +'<div style="display:flex;justify-content:space-between;align-items:baseline">'
+      +'<span style="font:500 10px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+'">Tous les filtres</span>'
+      +'<button data-a="closeDrawer" style="font:400 15px/1 \'IBM Plex Mono\',monospace;color:'+MUT+';padding:6px 4px;min-height:38px">✕</button></div>'
+      +filtersBody(true)
+      +'<button data-a="closeDrawer" style="display:block;width:100%;margin-top:14px;background:'+INK+';color:'+PAPER
+      +';padding:15px;text-align:center;font:500 13px/1 Archivo,sans-serif;min-height:50px">Voir les '+num(filtered().length)+' épisodes</button>'
+      +'</div></div>';
+  }
+  return h;
+}
+
+function sheet(e){
+  var c=clean(e), inQ=S.queue.indexOf(e.id)>=0, isDone=S.done.indexOf(e.id)>=0;
+  var parts=String(e.l||e.c||'').split('\n\n').filter(Boolean);
+  var full=S.expand===e.id;
+  var h='<div style="position:fixed;inset:0;z-index:40">'
+    +'<div data-a="closeSheet" style="position:absolute;inset:0;background:rgba(22,21,15,.42)"></div>'
+    +'<div style="position:absolute;left:0;right:0;top:12px;bottom:0;background:'+PAPER+';border-top:2px solid '+INK
+    +';overflow:auto;animation:shIn .24s ease-out;-webkit-overflow-scrolling:touch">';
+  h+='<div style="position:sticky;top:0;z-index:3;background:'+PAPER+';border-bottom:1px solid '+INK+';padding:13px 18px 12px">'
+    +'<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">'
+    +'<span style="font:400 10.5px/1.4 \'IBM Plex Mono\',monospace;color:'+MUT+'">'+fmtDate(e.d)+(isDone?' · ✓ écouté':'')+'</span>'
+    +'<button data-a="closeSheet" style="flex:none;font:400 13px/1 \'IBM Plex Mono\',monospace;color:'+MUT+';padding:4px 2px;min-height:36px">✕ fermer</button></div>'
+    +'<div style="display:flex;gap:12px;align-items:baseline;margin-top:5px">'
+    +'<span style="flex:1;min-width:0;font:500 19px/1.28 Newsreader,serif">'+esc(c.titre)+'</span>'
+    +'<span style="flex:none;font:500 19px/1 Newsreader,serif">'+Math.round(e.dur/60)+'<span style="font-size:11px;color:'+MUT+'"> min</span></span></div></div>';
+  h+='<div style="padding:16px 18px 26px">';
+  h+='<div style="font:400 14px/1.55 Newsreader,serif;font-style:italic;color:#2c2113">'+esc(guestsOf(e))+'</div>';
+  h+='<div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px">'
+    +'<button data-a="pickTheme" data-v="'+esc(e.th)+'" style="border:1px solid '+RED+';background:#f9ece9;color:#8f1c14;padding:7px 11px;min-height:36px;font:500 11.5px/1.1 Archivo,sans-serif">'+esc(e.th)+'</button>';
+  if(e.st && e.st!=='(général)') h+='<button data-a="pickSub" data-v="'+esc(e.th)+'|'+esc(e.st)+'" style="border:1px solid #c46a1d;background:#fbf0e2;color:#9c500e;padding:7px 11px;min-height:36px;font:500 11.5px/1.1 Archivo,sans-serif">'+esc(e.st)+'</button>';
+  if(e.s) h+='<button data-a="pickSerie" data-v="'+esc(e.s)+'" style="border:1px solid '+LINE+';background:'+SAND+';color:#4b463a;padding:7px 11px;min-height:36px;font:400 11.5px/1.1 Archivo,sans-serif">série '+esc(e.s)+(c.num?' '+esc(c.num):'')+'</button>';
+  h+='</div>';
+  h+='<div style="margin-top:18px">';
+  if(full){
+    h+=parts.map(function(p){ return '<p style="margin:0 0 12px;font:400 15px/1.65 Newsreader,serif;color:#332f26">'+esc(p)+'</p>'; }).join('');
+  }else{
+    h+='<p style="margin:0;font:400 15px/1.65 Newsreader,serif;color:#332f26;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden">'+esc(parts[0]||'')+'</p>'
+      +'<button data-a="expand" data-v="'+e.id+'" style="margin-top:8px;font:400 12.5px/1 Archivo,sans-serif;color:'+RED+';min-height:40px">Lire la suite ↓</button>';
+  }
+  h+='</div>';
+  if((e.inv||[]).length){
+    h+='<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:20px 0 9px">Invités</div>'
+      +'<div style="display:flex;flex-wrap:wrap;gap:7px">'+(e.inv||[]).map(function(g){
+        return '<button data-a="pickInvite" data-v="'+esc(g.n)+'" style="border:1px solid '+LINE+';background:'+SAND+';padding:9px 11px;min-height:44px;max-width:100%">'
+          +'<span style="display:block;font:500 14px/1.3 Newsreader,serif">'+esc(g.n)+'</span>'
+          +'<span style="display:block;font:400 11px/1.35 Archivo,sans-serif;color:'+MUT+'">'+esc(g.q||'')+'</span></button>';
+      }).join('')+'</div>';
+  }
+  if(e.ref && e.ref.length>2){
+    h+='<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:20px 0 8px">Références</div>'
+      +'<div style="font:400 13px/1.65 Newsreader,serif;color:#6f6859">'+esc(String(e.ref).split(' | ').join(' · '))+'</div>';
+  }
+  h+='<button data-a="done" data-v="'+e.id+'" style="margin-top:20px;font:400 12.5px/1 Archivo,sans-serif;color:'+(isDone?RED:'#4b463a')+';min-height:42px">'
+    +(isDone?'✓ déjà écouté':'Marquer comme écouté')+'</button>';
+  h+='</div>';
+  h+='<div style="position:sticky;bottom:0;display:flex;gap:9px;background:'+PAPER+';border-top:1px solid '+LINE+';padding:11px 18px 14px">'
+    +'<a href="'+esc(e.u)+'" target="_blank" rel="noopener" style="flex:1;background:'+INK+';color:'+PAPER
+    +';padding:15px 12px;text-align:center;font:500 12.5px/1 Archivo,sans-serif;min-height:48px">Écouter sur Radio France ↗</a>'
+    +'<button data-a="queue" data-v="'+e.id+'" style="flex:none;padding:15px 14px;border:1px solid '+(inQ?RED:LINE)+';background:'+(inQ?'#f7ecea':PAPER)
+    +';color:'+(inQ?RED:'#4b463a')+';text-align:center;font:500 12.5px/1 Archivo,sans-serif;min-height:48px;white-space:nowrap">'
+    +(inQ?'✓ dans la file':'+ À écouter')+'</button></div>';
+  h+='</div></div>';
+  return h;
+}
+
+/* ---------- vue ordinateur ---------- */
+function desktopView(){
+  var list=S.ready?filtered():[];
+  var h='<div style="min-height:100vh">';
+  h+='<header style="padding:30px 44px 0;max-width:1680px;margin:0 auto">'
+    +'<h1 style="margin:0;font:400 48px/1 Newsreader,serif;letter-spacing:-.02em;text-align:center">Entendez-vous l\'éco&nbsp;?</h1>'
+    +'<div style="display:flex;justify-content:center;gap:10px;align-items:center;font:400 11px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:13px 0 16px">'
+    +'<span>1 747 épisodes</span><span style="color:#cdc6b6">·</span><span>2017 — 2026</span><span style="color:#cdc6b6">·</span><span>France Culture</span><span style="color:#cdc6b6">·</span><span>1 673 heures</span></div>'
+    +'<div style="border-top:1px solid '+INK+';border-bottom:3px double '+INK+';height:4px"></div>';
+  var tabs=[['eps','Épisodes',num(list.length)],['inv',"Index des invités",S.ready?num(D.inv.length):''],['ser','Séries',S.ready?num(D.ser.length):''],['queue','À écouter',num(S.queue.length)]];
+  h+='<nav style="display:flex;gap:30px;padding:14px 2px 0">'+tabs.map(function(t){
+    var on=S.tab===t[0];
+    return '<button data-a="tab" data-v="'+t[0]+'" style="display:flex;align-items:baseline;gap:7px;padding-bottom:11px;border-bottom:2px solid '
+      +(on?INK:'transparent')+';color:'+(on?INK:MUT)+'">'
+      +'<span style="font:500 13px/1 Archivo,sans-serif">'+t[1]+'</span>'
+      +'<span style="font:400 11px/1 \'IBM Plex Mono\',monospace;color:#a49c8b">'+t[2]+'</span></button>';
+  }).join('')+'</nav></header>';
+
+  if(!S.ready){
+    h+='<div style="max-width:1680px;margin:0 auto;border-top:1px solid '+LINE+';padding:70px 44px"><div style="border:1px dashed '+LINE
+      +';padding:70px;text-align:center;font:400 16px/1.6 Newsreader,serif;font-style:italic;color:#a49c8b">Chargement de l’archive — 1 747 épisodes et leurs résumés complets…</div></div></div>';
+    return h;
+  }
+
+  if(S.tab==='eps'){
+    h+='<main style="display:flex;align-items:flex-start;max-width:1680px;margin:0 auto;border-top:1px solid '+LINE+'">';
+    h+='<aside style="width:288px;flex:none;border-right:1px solid '+LINE+';padding:24px 26px 60px;position:sticky;top:0">'
+      +'<input type="search" data-a="q" value="'+esc(S.q)+'" placeholder="dette, Piketty, Rungis…" aria-label="Rechercher un épisode" style="width:100%;border:none;border-bottom:1px solid '+INK
+      +';background:none;padding:0 0 7px;font:400 16px/1.2 Newsreader,serif">'
+      +'<div style="font:400 11.5px/1.4 Archivo,sans-serif;color:#a49c8b;margin:7px 0 26px">Titres, résumés complets et invités.</div>'
+      +filtersBody(false)+'</aside>';
+    h+='<section style="flex:1;min-width:0;padding:24px 40px 70px">';
+
+    if(S.themesOpen){
+      var maxTh=Math.max.apply(null,D.tax.map(function(t){return t.n;}));
+      h+='<div style="border:1px solid '+LINE+';background:'+SAND+';padding:20px 24px 22px;margin-bottom:22px">'
+        +'<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px">'
+        +'<span style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+'">Vue d’ensemble — 17 thèmes, '+num(D.eps.length)+' épisodes classés</span>'
+        +'<button data-a="hideThemes" style="font:400 12.5px/1 Newsreader,serif;font-style:italic;color:'+RED+'">replier ▴</button></div>'
+        +'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:9px 44px">'
+        +D.tax.slice().sort(function(a,b){return b.n-a.n;}).map(function(t){
+          var on=S.theme===t.th;
+          return '<button data-a="barTheme" data-v="'+esc(t.th)+'" style="display:flex;align-items:center;gap:12px;min-width:0">'
+            +'<span style="width:200px;flex:none;font:400 13.5px/1.25 Newsreader,serif;color:'+(on?RED:INK)+'">'+esc(t.th)+'</span>'
+            +'<span style="flex:1;height:10px;background:#e7e1d3;display:block"><span style="display:block;height:10px;width:'+Math.round(t.n/maxTh*100)+'%;background:'+(on?RED:INK)+'"></span></span>'
+            +'<span style="width:34px;flex:none;text-align:right;font:400 11px/1 \'IBM Plex Mono\',monospace;color:'+MUT+'">'+t.n+'</span></button>';
+        }).join('')+'</div></div>';
+    }
+
+    var chips=chipList();
+    h+='<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;min-height:26px">'
+      +chips.map(function(c){
+        return '<button data-a="unchip" data-v="'+c[0]+'" style="border:1px solid '+RED+';color:'+RED+';padding:4px 11px;font:400 12px/1.3 Archivo,sans-serif">'+esc(c[1])+' ✕</button>';
+      }).join('')
+      +(!S.themesOpen?'<button data-a="openThemes" style="font:400 12.5px/1 Newsreader,serif;font-style:italic;color:'+MUT+'">vue d’ensemble ▾</button>':'')
+      +'</div>';
+
+    h+='<div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid '+INK+';padding-bottom:9px">'
+      +'<span style="font:400 17px/1.2 Newsreader,serif"><b style="font-weight:600">'+num(list.length)+'</b> <span style="color:#6f6859">épisodes · '
+      +fmtHours(list.reduce(function(a,e){return a+e.dur;},0))+' d’écoute</span></span>'
+      +'<div style="display:flex;gap:18px;align-items:baseline">'
+      +'<button data-a="random" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#6f6859">Au hasard ↻</button>'+sortSel(false)+'</div></div>';
+
+    var openIdx=S.open==null?-1:list.findIndex(function(e){return e.id===S.open;});
+    var eff=Math.max(S.limit,openIdx+1);
+    h+=list.slice(0,eff).map(deskRow).join('');
+    if(!list.length) h+='<div style="border:1px dashed '+LINE+';padding:56px;text-align:center;font:400 16px/1.5 Newsreader,serif;font-style:italic;color:'+MUT+'">Aucun épisode ne répond à ces critères.</div>';
+    if(list.length>eff) h+='<button data-a="more" style="display:block;margin:30px auto 0;border:1px solid '+LINE
+      +';padding:12px 30px;font:400 14px/1 Newsreader,serif;color:#4b463a">Afficher 40 épisodes de plus  ('+num(list.length-eff)+' restants)</button>';
+    h+='</section></main>';
+  }
+
+  if(S.tab==='inv') h+='<main style="max-width:1680px;margin:0 auto;border-top:1px solid '+LINE+';padding:26px 44px 70px">'+invitesBody(false)+'</main>';
+  if(S.tab==='ser') h+='<main style="max-width:1680px;margin:0 auto;border-top:1px solid '+LINE+';padding:26px 44px 70px">'+seriesBody(false)+'</main>';
+  if(S.tab==='queue') h+='<main style="max-width:1100px;margin:0 auto;border-top:1px solid '+LINE+';padding:26px 44px 70px">'+queueBody(false)+'</main>';
+
+  h+='<footer style="max-width:1680px;margin:0 auto;border-top:1px solid '+LINE+';padding:20px 44px 40px;font:400 12px/1.6 Archivo,sans-serif;color:#a49c8b;text-align:center">'
+    +'Données extraites de radiofrance.fr en août 2026 · classement thématique semi-automatique · les liens « Écouter » ouvrent la page officielle de l’épisode.'
+    +'<div style="margin-top:10px;color:#b8b1a1">Projet personnel et indépendant, sans lien avec Radio France ni France Culture. Les titres, résumés et enregistrements sont la propriété de Radio France&nbsp;; ils sont repris ici à des fins de documentation et d’orientation vers les pages d’écoute officielles. Retrait sur simple demande.</div></footer>';
+  h+='</div>';
+  return h;
+}
+
+function deskRow(e){
+  var c=clean(e), open=S.open===e.id, long=e.dur>=2700;
+  var inQ=S.queue.indexOf(e.id)>=0, isDone=S.done.indexOf(e.id)>=0;
+  var h='<article id="ep-'+e.id+'" style="border-bottom:1px solid '+LINE+';padding:17px 0">';
+  h+='<div style="display:grid;grid-template-columns:92px 1fr 100px;gap:0 24px;align-items:baseline">'
+    +'<div style="font:400 12px/1.55 Archivo,sans-serif;color:'+MUT+'">'+fmtDate(e.d)
+    +(isDone?'<span style="display:block;color:'+RED+';font-size:11px">✓ écouté</span>':'')+'</div>'
+    +'<div style="min-width:0">'
+    +'<button class="hov" data-a="open" data-v="'+e.id+'" style="display:block;width:100%;margin:0 0 6px;font:500 21px/1.28 Newsreader,serif;color:'
+    +(isDone?'#a49c8b':(long?INK:'#6f6859'))+'">'+esc(c.titre)+'</button>';
+  if(!open) h+='<p style="margin:0 0 7px;font:400 14.5px/1.5 Newsreader,serif;color:#4b463a">'+esc(e.c)+'</p>';
+  h+='<div style="display:flex;flex-wrap:wrap;gap:0 10px;font:400 12.5px/1.6 Newsreader,serif;font-style:italic;color:#6f6859">'
+    +'<span>'+esc(guestsOf(e))+'</span><span style="color:#cdc6b6">·</span>'
+    +'<button data-a="pickSerie" data-v="'+esc(e.s||'')+'" style="font:inherit;color:'+(e.s?'#4b463a':'#a49c8b')+';border-bottom:'+(e.s?'1px solid #cdc6b6':'none')+'">'
+    +(e.s?'série '+esc(e.s)+(c.num?' '+esc(c.num):''):'épisode isolé')+'</button>'
+    +'<span style="color:#cdc6b6">·</span>'
+    +'<button data-a="pickTheme" data-v="'+esc(e.th)+'" style="font:inherit;color:'+RED+'">'+esc(e.th)+(e.st&&e.st!=='(général)'?' › '+esc(e.st):'')+'</button>'
+    +'</div></div>'
+    +'<div style="text-align:right"><div style="font:500 24px/1 Newsreader,serif;color:'+(long?INK:'#a49c8b')+'">'+Math.round(e.dur/60)
+    +'<span style="font-size:13px;color:'+MUT+'"> min</span></div>'
+    +'<div style="height:3px;background:#e7e1d3;margin-top:8px"><div style="height:3px;width:'+Math.min(100,Math.round(e.dur/3900*100))+'%;background:'+(long?INK:'#a49c8b')+'"></div></div></div></div>';
+
+  if(open){
+    var parts=String(e.l||e.c||'').split('\n\n').filter(Boolean);
+    h+='<div style="display:grid;grid-template-columns:92px 1fr 100px;gap:0 24px;margin-top:16px"><div></div>'
+      +'<div style="border-top:1px dashed '+LINE+';padding-top:16px;min-width:0">'
+      +parts.map(function(p){ return '<p style="margin:0 0 11px;font:400 15px/1.62 Newsreader,serif;color:#332f26;max-width:74ch">'+esc(p)+'</p>'; }).join('');
+    if((e.inv||[]).length){
+      h+='<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:20px 0 10px">Invités</div>'
+        +'<div style="display:flex;flex-wrap:wrap;gap:8px">'+(e.inv||[]).map(function(g){
+          return '<button data-a="pickInvite" data-v="'+esc(g.n)+'" style="border:1px solid '+LINE+';background:'+SAND+';padding:7px 11px;max-width:330px">'
+            +'<span style="display:block;font:500 13.5px/1.3 Newsreader,serif">'+esc(g.n)+'</span>'
+            +'<span style="display:block;font:400 11.5px/1.4 Archivo,sans-serif;color:'+MUT+'">'+esc(g.q||'')+'</span></button>';
+        }).join('')+'</div>';
+    }
+    if(e.ref && e.ref.length>2){
+      h+='<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:20px 0 8px">Références</div>'
+        +'<div style="font:400 13px/1.65 Newsreader,serif;color:#6f6859;max-width:80ch">'+esc(String(e.ref).split(' | ').join(' · '))+'</div>';
+    }
+    var nr=nearOf(e);
+    if(nr.length){
+      h+='<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin:20px 0 8px">À côté de celui-ci</div>'
+        +'<div style="display:flex;flex-direction:column;gap:5px">'+nr.map(function(x){
+          return '<button data-a="goto" data-v="'+x.id+'" style="display:flex;justify-content:space-between;gap:14px;border-bottom:1px solid #f0ebdd;padding-bottom:5px;font:400 14px/1.4 Newsreader,serif">'
+            +'<span>'+esc(clean(x).titre)+'</span><span style="font:400 11px/1 \'IBM Plex Mono\',monospace;color:'+MUT+';flex:none">'+Math.round(x.dur/60)+' min</span></button>';
+        }).join('')+'</div>';
+    }
+    h+='<div style="display:flex;gap:16px;align-items:center;margin-top:20px">'
+      +'<a href="'+esc(e.u)+'" target="_blank" rel="noopener" style="background:'+INK+';color:'+PAPER+';padding:9px 15px;font:500 12.5px/1 Archivo,sans-serif">Écouter sur Radio France ↗</a>'
+      +'<button class="hov" data-a="queue" data-v="'+e.id+'" style="font:400 12.5px/1 Archivo,sans-serif;color:#4b463a;border-bottom:1px solid #cdc6b6;padding-bottom:4px">'
+      +(inQ?'✓ dans la file d’écoute':'+ Ajouter à la file d’écoute')+'</button>'
+      +'<button class="hov" data-a="done" data-v="'+e.id+'" style="font:400 12.5px/1 Archivo,sans-serif;color:'+(isDone?RED:'#4b463a')+';border-bottom:1px solid #cdc6b6;padding-bottom:4px">'
+      +(isDone?'✓ déjà écouté':'Marquer comme écouté')+'</button>'
+      +'<button data-a="open" data-v="'+e.id+'" style="font:400 12.5px/1 Archivo,sans-serif;color:'+MUT+'">replier ▴</button></div>';
+    h+='</div><div></div></div>';
+  }
+  return h+'</article>';
+}
+
+/* ---------- invités ---------- */
+function invitesFiltered(){
+  var inv=D.inv, qi=S.qi.trim().toLowerCase();
+  if(qi) inv=inv.filter(function(g){ return (g.n+' '+(g.q||'')).toLowerCase().indexOf(qi)>=0; });
+  if(S.prof) inv=inv.filter(function(g){ return g.p===S.prof; });
+  return inv.slice().sort(S.sortInv==='az'?function(a,b){ return a.n.localeCompare(b.n,'fr'); }
+    :S.sortInv==='prof'?function(a,b){ return (a.p||'').localeCompare(b.p||'','fr')||b.eps.length-a.eps.length; }
+    :function(a,b){ return b.eps.length-a.eps.length||a.n.localeCompare(b.n,'fr'); });
+}
+function invitesBody(mobile){
+  var inv=invitesFiltered(), h='';
+  if(mobile){
+    h+='<div style="padding:14px 18px 0">'
+      +'<input type="search" data-a="qi" value="'+esc(S.qi)+'" placeholder="Chercher un invité…" aria-label="Chercher un invité" style="width:100%;border:none;border-bottom:1px solid '+INK
+      +';background:none;padding:0 0 8px;font:400 16px/1.2 Newsreader,serif">'
+      +'<div style="display:flex;gap:9px;margin-top:12px">'
+      +'<select data-a="prof" style="flex:1;min-width:0;font:400 13px/1.2 Newsreader,serif;min-height:42px">'+optList(profOpts(),S.prof)+'</select>'
+      +'<select data-a="sortInv" style="flex:1;min-width:0;font:400 13px/1.2 Newsreader,serif;min-height:42px">'
+      +optList([['nb','Par passages'],['az','Alphabétique'],['prof','Par profession']],S.sortInv)+'</select></div>'
+      +'<div style="font:400 11px/1 Archivo,sans-serif;color:'+MUT+';margin-top:12px">'+num(inv.length)+' invités</div></div>';
+    h+='<div style="margin-top:8px">'+inv.slice(0,S.limitInv).map(function(g){
+      return '<button data-a="pickInvite" data-v="'+esc(g.n)+'" style="display:flex;width:100%;gap:12px;align-items:baseline;border-bottom:1px solid '+LINE+';padding:13px 18px;min-height:52px">'
+        +'<span style="flex:1;min-width:0"><span style="display:block;font:500 16px/1.3 Newsreader,serif">'+esc(g.n)+'</span>'
+        +'<span style="display:block;font:400 12.5px/1.45 Newsreader,serif;color:#6f6859;margin-top:2px">'+esc(g.q||'—')+'</span></span>'
+        +'<span style="flex:none;font:500 14px/1 \'IBM Plex Mono\',monospace;color:'+(g.eps.length>=5?RED:MUT)+'">'+g.eps.length+'</span></button>';
+    }).join('')+'</div>';
+    if(inv.length>S.limitInv) h+='<button data-a="moreInv" style="display:block;width:calc(100% - 36px);margin:22px 18px 30px;border:1px solid '+LINE
+      +';padding:15px;text-align:center;font:400 14px/1 Newsreader,serif;color:#4b463a;min-height:50px">Afficher 80 invités de plus</button>';
+    return h;
+  }
+  var stars=D.inv.slice(0,34).map(function(g,i){
+    return '<div style="position:absolute;left:'+((i%12)*8.2+((i*37)%5)).toFixed(1)+'%;top:'+(Math.floor(i/12)*31+((i*17)%14)).toFixed(1)
+      +'%;width:'+Math.round(10+g.eps.length*1.7)+'px;height:'+Math.round(10+g.eps.length*1.7)+'px;border-radius:50%;background:'
+      +(i%7===0?RED:(i%3===0?'#4b463a':'#b6ae9c'))+'"></div>';
+  }).join('');
+  h+='<div style="border:1px solid '+LINE+';background:'+SAND+';padding:18px 24px 14px;margin-bottom:24px">'
+    +'<div style="font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:'+MUT+';margin-bottom:10px">Les habitués — les invités venus cinq fois ou plus</div>'
+    +'<div style="position:relative;height:150px">'+stars+'</div></div>';
+  h+='<div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-bottom:18px">'
+    +'<input type="search" data-a="qi" value="'+esc(S.qi)+'" placeholder="Chercher un invité…" aria-label="Chercher un invité" style="flex:1;min-width:260px;border:none;border-bottom:1px solid '+INK
+    +';background:none;padding:0 0 7px;font:400 16px/1.2 Newsreader,serif">'
+    +'<select data-a="prof" style="font:400 14px/1.2 Newsreader,serif">'+optList(profOpts(),S.prof)+'</select>'
+    +'<select data-a="sortInv" style="font:400 14px/1.2 Newsreader,serif">'
+    +optList([['nb','Par nombre de passages'],['az','Alphabétique'],['prof','Par profession']],S.sortInv)+'</select></div>';
+  h+='<div style="display:grid;grid-template-columns:250px 1fr 180px 60px;gap:0 24px;border-bottom:1px solid '+INK
+    +';padding-bottom:9px;font:500 9.5px/1 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:'+MUT+'">'
+    +'<span>Nom · <b style="font-weight:400;color:'+INK+'">'+num(inv.length)+'</b></span><span>Présenté à l’antenne comme</span><span>Profession</span><span style="text-align:right">Passages</span></div>';
+  h+=inv.slice(0,S.limitInv).map(function(g){
+    return '<button class="hovbg" data-a="pickInvite" data-v="'+esc(g.n)+'" style="display:grid;grid-template-columns:250px 1fr 180px 60px;gap:0 24px;width:100%;align-items:baseline;border-bottom:1px solid '+LINE+';padding:13px 6px">'
+      +'<span style="font:500 16px/1.3 Newsreader,serif">'+esc(g.n)+'</span>'
+      +'<span style="font:400 13.5px/1.45 Newsreader,serif;color:#6f6859">'+esc(g.q||'—')+'</span>'
+      +'<span style="font:400 12px/1.3 Archivo,sans-serif;color:#4b463a">'+esc(g.p||'Autre / non précisé')+'</span>'
+      +'<span style="text-align:right;font:500 14px/1 \'IBM Plex Mono\',monospace;color:'+(g.eps.length>=5?RED:MUT)+'">'+g.eps.length+'</span></button>';
+  }).join('');
+  if(inv.length>S.limitInv) h+='<button data-a="moreInv" style="display:block;margin:30px auto 0;border:1px solid '+LINE
+    +';padding:12px 30px;font:400 14px/1 Newsreader,serif;color:#4b463a">Afficher 80 invités de plus</button>';
+  return h;
+}
+
+/* ---------- séries ---------- */
+function seriesBody(mobile){
+  var ser=D.ser, qs=S.qs.trim().toLowerCase(), h='';
+  if(qs) ser=ser.filter(function(x){ return x.s.toLowerCase().indexOf(qs)>=0; });
+  var meta=function(x){ return x.n+' épisodes · '+x.d1.slice(0,4)+(x.d1.slice(0,4)===x.d2.slice(0,4)?'':' → '+x.d2.slice(0,4)); };
+  if(mobile){
+    h+='<div style="padding:14px 18px 0">'
+      +'<input type="search" data-a="qs" value="'+esc(S.qs)+'" placeholder="Chercher une série…" aria-label="Chercher une série" style="width:100%;border:none;border-bottom:1px solid '+INK
+      +';background:none;padding:0 0 8px;font:400 16px/1.2 Newsreader,serif">'
+      +'<div style="font:400 11px/1 Archivo,sans-serif;color:'+MUT+';margin-top:12px">'+num(ser.length)+' séries</div></div>';
+    h+='<div style="margin-top:8px">'+ser.slice(0,S.limitSer).map(function(x){
+      return '<button data-a="pickSerie" data-v="'+esc(x.s)+'" style="display:block;width:100%;border-bottom:1px solid '+LINE+';padding:15px 18px;min-height:56px">'
+        +'<span style="display:block;font:500 17px/1.28 Newsreader,serif">'+esc(x.s)+'</span>'
+        +'<span style="display:block;font:400 12px/1.4 Archivo,sans-serif;color:'+RED+';margin-top:5px">'+esc(x.th||'—')+'</span>'
+        +'<span style="display:block;font:400 11px/1 \'IBM Plex Mono\',monospace;color:'+MUT+';margin-top:6px">'+meta(x)+'</span></button>';
+    }).join('')+'</div>';
+    if(ser.length>S.limitSer) h+='<button data-a="moreSer" style="display:block;width:calc(100% - 36px);margin:22px 18px 30px;border:1px solid '+LINE
+      +';padding:15px;text-align:center;font:400 14px/1 Newsreader,serif;color:#4b463a;min-height:50px">Afficher 60 séries de plus</button>';
+    return h;
+  }
+  h+='<div style="display:flex;gap:14px;align-items:baseline;margin-bottom:18px">'
+    +'<input type="search" data-a="qs" value="'+esc(S.qs)+'" placeholder="Chercher une série…" aria-label="Chercher une série" style="flex:1;border:none;border-bottom:1px solid '+INK
+    +';background:none;padding:0 0 7px;font:400 16px/1.2 Newsreader,serif">'
+    +'<span style="font:400 13px/1 Newsreader,serif;font-style:italic;color:'+MUT+'">'+num(ser.length)+' séries de deux épisodes ou plus</span></div>';
+  h+='<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:'+LINE+';border:1px solid '+LINE+'">'
+    +ser.slice(0,S.limitSer).map(function(x){
+      return '<button class="hovbg" data-a="pickSerie" data-v="'+esc(x.s)+'" style="background:'+PAPER+';padding:17px 20px;display:flex;flex-direction:column;gap:8px;height:100%">'
+        +'<span style="font:500 18px/1.28 Newsreader,serif">'+esc(x.s)+'</span>'
+        +'<span style="font:400 12px/1.4 Archivo,sans-serif;color:'+RED+'">'+esc(x.th||'—')+'</span>'
+        +'<span style="font:400 11.5px/1 \'IBM Plex Mono\',monospace;color:'+MUT+';margin-top:auto">'+meta(x)+'</span></button>';
+    }).join('')+'</div>';
+  if(ser.length>S.limitSer) h+='<button data-a="moreSer" style="display:block;margin:30px auto 0;border:1px solid '+LINE
+    +';padding:12px 30px;font:400 14px/1 Newsreader,serif;color:#4b463a">Afficher 60 séries de plus</button>';
+  return h;
+}
+
+/* ---------- file d'écoute ---------- */
+function queueBody(mobile){
+  var rows=S.queue.map(function(id){ return D.eps[id]; }).filter(Boolean), h='';
+  var hours=fmtHours(rows.reduce(function(a,e){return a+e.dur;},0));
+  var doneLabel=S.done.length? num(S.done.length)+' épisodes marqués écoutés' : 'Aucun épisode marqué pour l’instant';
+  if(mobile){
+    h+='<div style="padding:16px 18px 0">'
+      +'<div style="font:400 16px/1.2 Newsreader,serif"><b style="font-weight:600">'+rows.length+'</b> <span style="color:#6f6859">épisodes en attente · '+hours+'</span></div>'
+      +'<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px">'
+      +'<button data-a="export" style="border:1px solid '+LINE+';padding:10px 13px;min-height:42px;font:400 12.5px/1 Archivo,sans-serif;color:#4b463a">Exporter</button>'
+      +'<button data-a="import" style="border:1px solid '+LINE+';padding:10px 13px;min-height:42px;font:400 12.5px/1 Archivo,sans-serif;color:#4b463a">Importer</button>'
+      +'<button data-a="clearQueue" style="border:1px solid '+LINE+';padding:10px 13px;min-height:42px;font:400 12.5px/1 Archivo,sans-serif;color:'+MUT+'">Vider la file</button></div></div>';
+    h+='<div style="margin-top:14px">'+rows.map(function(e){
+      return '<div style="border-bottom:1px solid '+LINE+';padding:15px 18px">'
+        +'<div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">'
+        +'<span style="font:400 11px/1.4 Archivo,sans-serif;color:'+MUT+'">'+fmtDate(e.d)+'</span>'
+        +'<span style="font:500 20px/1 Newsreader,serif">'+Math.round(e.dur/60)+'<span style="font-size:12px;color:'+MUT+'"> min</span></span></div>'
+        +'<div style="font:500 17px/1.3 Newsreader,serif;margin-top:6px">'+esc(clean(e).titre)+'</div>'
+        +'<div style="font:400 12.5px/1.5 Newsreader,serif;font-style:italic;color:#6f6859;margin-top:5px">'+esc(guestsOf(e))+'</div>'
+        +'<div style="display:flex;gap:9px;margin-top:12px">'
+        +'<a href="'+esc(e.u)+'" target="_blank" rel="noopener" style="flex:1;background:'+INK+';color:'+PAPER
+        +';padding:12px;text-align:center;font:500 12.5px/1 Archivo,sans-serif;min-height:44px">Écouter ↗</a>'
+        +'<button data-a="done" data-v="'+e.id+'" style="flex:none;padding:12px 14px;border:1px solid '+LINE+';font:400 12px/1 Archivo,sans-serif;color:#4b463a;min-height:44px;white-space:nowrap">écouté ✓</button>'
+        +'<button data-a="queue" data-v="'+e.id+'" style="flex:none;padding:12px 14px;border:1px solid '+LINE+';font:400 12px/1 Archivo,sans-serif;color:'+MUT+';min-height:44px">✕</button></div></div>';
+    }).join('')+'</div>';
+    if(!rows.length) h+='<div style="margin:24px 18px;border:1px dashed '+LINE+';padding:40px 20px;text-align:center;font:400 15px/1.6 Newsreader,serif;font-style:italic;color:'+MUT
+      +'">Rien pour l’instant. Ouvre un épisode et ajoute-le à la file&nbsp;; elle est conservée d’une session à l’autre.</div>';
+    h+='<div style="padding:18px;font:400 12px/1.6 Archivo,sans-serif;color:#a49c8b;text-align:center">'+doneLabel
+      +' · marquer un épisode écouté le retire de la file. Ta liste est enregistrée dans ce navigateur.</div>';
+    return h;
+  }
+  h+='<div style="display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid '+INK+';padding-bottom:9px">'
+    +'<span style="font:400 17px/1.2 Newsreader,serif"><b style="font-weight:600">'+rows.length+'</b> <span style="color:#6f6859">épisodes en attente · '+hours+'</span></span>'
+    +'<div style="display:flex;gap:18px;align-items:baseline">'
+    +'<button data-a="export" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#4b463a">Exporter ma liste</button>'
+    +'<button data-a="import" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:#4b463a">Importer une liste</button>'
+    +'<button data-a="clearQueue" style="font:400 13px/1 Newsreader,serif;font-style:italic;color:'+MUT+'">Vider la file</button></div></div>';
+  h+=rows.map(function(e){
+    return '<div style="display:grid;grid-template-columns:92px 1fr 120px 100px;gap:0 24px;align-items:baseline;border-bottom:1px solid '+LINE+';padding:16px 0">'
+      +'<div style="font:400 12px/1.4 Archivo,sans-serif;color:'+MUT+'">'+fmtDate(e.d)+'</div>'
+      +'<div><div style="font:500 19px/1.3 Newsreader,serif">'+esc(clean(e).titre)+'</div>'
+      +'<div style="font:400 12.5px/1.5 Newsreader,serif;font-style:italic;color:#6f6859;margin-top:5px">'+esc(guestsOf(e))+'</div></div>'
+      +'<a href="'+esc(e.u)+'" target="_blank" rel="noopener" style="font:500 12.5px/1 Archivo,sans-serif;border-bottom:1px solid #cdc6b6;padding-bottom:4px;justify-self:start">Écouter ↗</a>'
+      +'<div style="text-align:right"><div style="font:500 22px/1 Newsreader,serif">'+Math.round(e.dur/60)+'<span style="font-size:12px;color:'+MUT+'"> min</span></div>'
+      +'<div style="display:flex;gap:12px;justify-content:flex-end;margin-top:8px">'
+      +'<button class="hov" data-a="done" data-v="'+e.id+'" style="font:400 11.5px/1 Archivo,sans-serif;color:#4b463a">écouté ✓</button>'
+      +'<button class="hov" data-a="queue" data-v="'+e.id+'" style="font:400 11.5px/1 Archivo,sans-serif;color:'+MUT+'">retirer ✕</button></div></div></div>';
+  }).join('');
+  if(!rows.length) h+='<div style="border:1px dashed '+LINE+';padding:56px;text-align:center;font:400 16px/1.6 Newsreader,serif;font-style:italic;color:'+MUT
+    +';margin-top:20px">Rien pour l’instant. Dépliez un épisode et ajoutez-le à la file&nbsp;;<br>elle est conservée d’une session à l’autre.</div>';
+  h+='<div style="margin-top:26px;font:400 12.5px/1.6 Archivo,sans-serif;color:#a49c8b;text-align:center">'+doneLabel
+    +' · marquer un épisode écouté le retire de la file.<br>Ta liste est enregistrée dans ce navigateur. Pour la retrouver sur un autre ordinateur, ou avant de nettoyer ton historique, utilise «&nbsp;Exporter ma liste&nbsp;».</div>';
+  return h;
+}
+
+/* ---------- rendu ---------- */
+function render(){
+  var scroll=window.scrollY;
+  app.innerHTML=isMob()?mobileView():desktopView();
+  document.body.style.overflow=(S.open!=null&&isMob())||S.drawer?'hidden':'';
+  if(S.focus){
+    var el=app.querySelector('[data-a="'+S.focus+'"]');
+    if(el && el.tagName==='INPUT'){
+      el.focus();
+      try{ el.setSelectionRange(S.caret,S.caret); }catch(e){}
+    }
+  }
+  if(scroll && !isMob()) window.scrollTo(0,scroll);
+}
+
+/* ---------- événements ---------- */
+app.addEventListener('click',function(ev){
+  var t=ev.target.closest('[data-a]');
+  if(!t) return;
+  if(t.tagName==='INPUT'||t.tagName==='SELECT') return;
+  var a=t.getAttribute('data-a'), v=t.getAttribute('data-v');
+  if(a==='tab'){ S.tab=v; S.drawer=false; S.durMenu=false; S.open=null; render(); return; }
+  if(a==='open'){
+    if(window.__swiped){ window.__swiped=false; return; }
+    S.open=(S.open===+v)?null:+v; S.expand=null; render(); return;
+  }
+  if(a==='closeSheet'){ S.open=null; S.expand=null; render(); return; }
+  if(a==='expand'){ S.expand=+v; render(); return; }
+  if(a==='queue'){ toggleQueue(+v); return; }
+  if(a==='done'){ toggleDone(+v); return; }
+  if(a==='drawer'){ S.drawer=true; S.durMenu=false; render(); return; }
+  if(a==='closeDrawer'){ S.drawer=false; render(); return; }
+  if(a==='durMenu'){ S.durMenu=!S.durMenu; render(); return; }
+  if(a==='dur'){ S.durMenu=false; set({dur:v,durMin:45}); return; }
+  if(a==='sec'){ set({sec:!S.sec}); return; }
+  if(a==='comp'){ set({comp:!S.comp}); return; }
+  if(a==='hideDone'){ set({hideDone:!S.hideDone}); return; }
+  if(a==='clearQ'){ set({q:''}); return; }
+  if(a==='clearInvite'){ set({invite:''}); return; }
+  if(a==='reset'){ resetAll(); return; }
+  if(a==='more'){ S.limit+=40; render(); return; }
+  if(a==='moreInv'){ S.limitInv+=80; render(); return; }
+  if(a==='moreSer'){ S.limitSer+=60; render(); return; }
+  if(a==='hideThemes'){ S.themesOpen=false; saveFilters(); render(); return; }
+  if(a==='openThemes'){ S.themesOpen=true; saveFilters(); render(); return; }
+  if(a==='barTheme'){ set({theme:S.theme===v?'':v,sub:''}); return; }
+  if(a==='pickTheme'){ S.open=null; set({theme:v,sub:''}); return; }
+  if(a==='pickSub'){ var p=v.split('|'); S.open=null; set({theme:p[0],sub:p[1]}); return; }
+  if(a==='pickSerie'){ if(!v) return; S.open=null; S.tab='eps'; set({serie:v,q:'',theme:'',sub:'',invite:'',dur:'',sort:'da'}); return; }
+  if(a==='pickInvite'){ S.open=null; S.tab='eps'; set({invite:v,q:'',theme:'',sub:'',serie:'',dur:''}); return; }
+  if(a==='unchip'){
+    var m={q:{q:''},dur:{dur:''},theme:{theme:'',sub:''},sub:{sub:''},theme2:{theme2:''},sec:{sec:false},
+      serie:{serie:''},comp:{comp:false},invite:{invite:''},years:{y1:'2017',y2:'2026'},hideDone:{hideDone:false}}[v];
+    if(m) set(m);
+    return;
+  }
+  if(a==='random'){
+    var l=filtered();
+    if(l.length){ var e=l[Math.floor(Math.random()*l.length)]; S.open=e.id; render(); focusEp(e.id); }
+    return;
+  }
+  if(a==='goto'){
+    S.open=+v; resetAll(); S.open=+v; render(); focusEp(+v); return;
+  }
+  if(a==='export'){ exportListe(); return; }
+  if(a==='import'){ importListe(); return; }
+  if(a==='clearQueue'){ S.queue=[]; lsSet('evleco:queue',[]); render(); return; }
+});
+
+app.addEventListener('input',function(ev){
+  var t=ev.target, a=t.getAttribute&&t.getAttribute('data-a');
+  if(!a) return;
+  if(a==='q'){ S.focus='q'; S.caret=t.selectionStart||0; set({q:t.value}); return; }
+  if(a==='qi'){ S.focus='qi'; S.caret=t.selectionStart||0; S.qi=t.value; S.limitInv=80; render(); return; }
+  if(a==='qs'){ S.focus='qs'; S.caret=t.selectionStart||0; S.qs=t.value; S.limitSer=60; render(); return; }
+});
+
+app.addEventListener('change',function(ev){
+  var t=ev.target, a=t.getAttribute&&t.getAttribute('data-a');
+  if(!a||t.tagName!=='SELECT') return;
+  S.focus=null;
+  if(a==='sort'){ S.sort=t.value; saveFilters(); render(); return; }
+  if(a==='theme'){ set({theme:t.value,sub:''}); return; }
+  if(a==='sub'){ set({sub:t.value}); return; }
+  if(a==='theme2'){ set({theme2:t.value}); return; }
+  if(a==='serie'){ set({serie:t.value}); return; }
+  if(a==='y1'){ set({y1:t.value}); return; }
+  if(a==='y2'){ set({y2:t.value}); return; }
+  if(a==='prof'){ S.prof=t.value; S.limitInv=80; render(); return; }
+  if(a==='sortInv'){ S.sortInv=t.value; render(); return; }
+});
+
+/* balayage vers la gauche = ajouter / retirer de la file */
+var sx=null, sy=null, sdx=0, sid=null;
+app.addEventListener('touchstart',function(ev){
+  var r=ev.target.closest&&ev.target.closest('[data-row]');
+  if(!r) return;
+  sid=+r.getAttribute('data-row'); sx=ev.touches[0].clientX; sy=ev.touches[0].clientY; sdx=0;
+},{passive:true});
+app.addEventListener('touchmove',function(ev){
+  if(sid==null||sx==null) return;
+  var dx=ev.touches[0].clientX-sx, dy=ev.touches[0].clientY-sy;
+  if(Math.abs(dy)>Math.abs(dx)){ sid=null; sx=null; if(S.swipe){ S.swipe=null; render(); } return; }
+  sdx=dx;
+  if(dx<-8){ S.swipe={id:sid,dx:Math.max(dx,-120)}; render(); }
+},{passive:true});
+app.addEventListener('touchend',function(){
+  var dx=sdx, id=sid;
+  sx=null; sy=null; sdx=0; sid=null;
+  S.swipe=null;
+  if(dx<-56 && id!=null){ window.__swiped=true; toggleQueue(id); }
+  else render();
+},{passive:true});
+
+document.addEventListener('keydown',function(ev){
+  if(ev.key!=='Escape') return;
+  if(S.open!=null||S.drawer||S.durMenu){ S.open=null; S.drawer=false; S.durMenu=false; render(); }
+});
+
+var lastMob=null, rt=null;
+window.addEventListener('resize',function(){
+  clearTimeout(rt);
+  rt=setTimeout(function(){
+    var m=isMob();
+    if(m!==lastMob){ lastMob=m; render(); }
+  },140);
+});
+
+/* ---------- démarrage ---------- */
+S.queue=lsGet('evleco:queue',[]) || [];
+S.done=lsGet('evleco:done',[]) || [];
+var saved=lsGet('evleco:filtres',null);
+if(saved) for(var k in saved) if(k in S) S[k]=saved[k];
+lastMob=isMob();
+render();
+
+var emb=window.__EVLECO||null;
+var source = emb
+  ? Promise.resolve([emb.eps,emb.tax,emb.inv,emb.ser])
+  : Promise.all(['data/episodes.json','data/taxonomie.json','data/invites.json','data/series.json']
+      .map(function(u){ return fetch(u).then(function(r){ if(!r.ok) throw new Error(u); return r.json(); }); }));
+
+source.then(function(res){
+  D.eps=res[0]; D.tax=res[1]; D.inv=res[2]; D.ser=res[3];
+  D.idx=D.eps.map(function(e){
+    return ((e.t||'')+' '+(e.c||'')+' '+(e.l||'')+' '+(e.s||'')+' '
+      +(e.inv||[]).map(function(g){return g.n+' '+(g.q||'');}).join(' ')).toLowerCase();
+  });
+  D.serieCount={};
+  D.eps.forEach(function(e){ if(e.s) D.serieCount[e.s]=(D.serieCount[e.s]||0)+1; });
+  S.queue=S.queue.filter(function(id){ return D.eps[id]; });
+  S.done=S.done.filter(function(id){ return D.eps[id]; });
+  S.ready=true;
+  render();
+}).catch(function(err){
+  console.error('Chargement des données',err);
+  app.innerHTML='<div style="max-width:640px;margin:80px auto;padding:0 24px;font:400 16px/1.6 Newsreader,serif">'
+    +'<div style="border:1px solid '+RED+';padding:24px">Les données de l’archive n’ont pas pu être chargées. '
+    +'Vérifiez que le dossier <code>data/</code> se trouve à côté de cette page, et que celle-ci est servie par un serveur web (et non ouverte directement depuis le disque).</div></div>';
+});
+})();
 </script>
-
-
-</body></html>
+</body>
+</html>

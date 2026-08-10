@@ -32,7 +32,8 @@ formats courts (~30 min) à partir de 2025. Le filtre « ≥ 45 min » est donc 
   de la liste en JSON.
 - Chaque épisode renvoie vers sa **page d'écoute officielle sur radiofrance.fr**.
 
-L'archive est conçue pour un **écran d'ordinateur**.
+L'archive s'adapte à l'écran : mise en page dense sur ordinateur, parcours repensé sur
+téléphone — recherche en tête, filtres sur une ligne, fiche d'épisode plein écran.
 
 ## Comment elle a été fabriquée
 
