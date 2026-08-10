@@ -910,11 +910,18 @@ app.addEventListener('touchmove',function(ev){
   if(dx<-8){ S.swipe={id:sid,dx:Math.max(dx,-120)}; render(); }
 },{passive:true});
 app.addEventListener('touchend',function(){
-  var dx=sdx, id=sid;
+  var dx=sdx, id=sid, moved=(S.swipe!=null);
   sx=null; sy=null; sdx=0; sid=null;
   S.swipe=null;
-  if(dx<-56 && id!=null){ window.__swiped=true; toggleQueue(id); }
-  else render();
+  if(dx<-56 && id!=null){
+    window.__swiped=true;
+    setTimeout(function(){ window.__swiped=false; },700);
+    toggleQueue(id);
+  }
+  /* Un simple toucher ne doit rien redessiner : render() remplace app.innerHTML,
+     ce qui détruirait la cible avant le click qui suit le touchend — plus aucun
+     bouton ne répondrait, et le champ de recherche n'ouvrirait pas le clavier. */
+  else if(moved) render();
 },{passive:true});
 
 document.addEventListener('keydown',function(ev){
