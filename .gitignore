@@ -18,9 +18,10 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# IDE
+# IDE et outils
 .idea/
 .vscode/
+.claude/
 
 # macOS / Windows
 .DS_Store
@@ -38,4 +39,5 @@ schema_sample.json
 # Fichiers temporaires
 *.log
 *.tmp
+*.bak
 *~
